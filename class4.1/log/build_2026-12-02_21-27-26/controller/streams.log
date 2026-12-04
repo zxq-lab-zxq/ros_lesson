@@ -1,0 +1,15 @@
+[0.028s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[0.147s] [ 50%] Built target turtle_srv
+[0.175s] [ 75%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[4.018s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[4.018s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:141:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ was not declared in this scope; did you mean ‘[01m[Kgoalhandle[m[K’?
+[4.018s]   141 |                 if (![01;31m[Kgoal_handle[m[K) {
+[4.018s]       |                      [01;31m[K^~~~~~~~~~~[m[K
+[4.018s]       |                      [32m[Kgoalhandle[m[K
+[4.018s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:138:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoalhandle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.019s]   138 |             [this]([01;35m[Kconst MoveGoalHandle::SharedPtr goalhandle[m[K)
+[4.019s]       |                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[5.669s] gmake[2]: *** [CMakeFiles/turtle_client.dir/build.make:76: CMakeFiles/turtle_client.dir/src/client.cpp.o] Error 1
+[5.670s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/turtle_client.dir/all] Error 2
+[5.670s] gmake: *** [Makefile:146: all] Error 2
+[5.676s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '2': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2

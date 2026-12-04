@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "/home/zxq/ros_lesson/class3.1/class3_1",
+    "C_Cpp.errorSquiggles": "enabled",
+    "editor.fontSize": 16,
+    "[cpp]": {
+        "editor.wordBasedSuggestions": "matchingDocuments"
+    }
+}

@@ -1,0 +1,292 @@
+[0.018s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2
+[0.107s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.400s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.450s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.466s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.512s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.557s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.835s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.877s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.467s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.761s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.977s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.984s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.511s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.592s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.598s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.662s] -- Added test 'lint_cmake' to check CMake code style
+[2.667s] -- Added test 'xmllint' to check XML markup files
+[2.671s] -- Configuring done (2.6s)
+[2.745s] -- Generating done (0.1s)
+[2.759s] -- Build files have been written to: /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces
+[2.793s] [  4%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.793s] [  4%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.222s] [  4%] Built target chapt4_interfaces__rosidl_generator_type_description
+[3.283s] [  4%] Built target ament_cmake_python_copy_chapt4_interfaces
+[3.305s] [  6%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.335s] [  6%] Built target chapt4_interfaces__rs
+[3.375s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.290s] [  8%] Built target chapt4_interfaces__cpp
+[4.351s] [ 11%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/patrol__description.c.o[0m
+[4.936s] [ 13%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/patrol__functions.c.o[0m
+[4.947s] running egg_info
+[4.988s] writing chapt4_interfaces.egg-info/PKG-INFO
+[4.992s] writing dependency_links to chapt4_interfaces.egg-info/dependency_links.txt
+[4.993s] writing top-level names to chapt4_interfaces.egg-info/top_level.txt
+[5.112s] reading manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[5.112s] writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[5.183s] [ 13%] Built target ament_cmake_python_build_chapt4_interfaces_egg
+[5.212s] [ 15%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/action/detail/move__description.c.o[0m
+[5.216s] [ 17%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/patrol__type_support.c.o[0m
+[5.285s] [ 20%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/action/detail/move__functions.c.o[0m
+[5.412s] [ 22%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/action/detail/move__type_support.c.o[0m
+[5.551s] [ 24%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_generator_c.so[0m
+[5.753s] [ 24%] Built target chapt4_interfaces__rosidl_generator_c
+[5.795s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.812s] [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.926s] [ 31%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chapt4_interfaces/srv/detail/patrol__type_support_c.cpp.o[0m
+[7.018s] [ 33%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chapt4_interfaces/srv/detail/dds_fastrtps/patrol__type_support.cpp.o[0m
+[7.945s] [ 35%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chapt4_interfaces/action/detail/move__type_support_c.cpp.o[0m
+[8.086s] [ 37%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chapt4_interfaces/action/detail/dds_fastrtps/move__type_support.cpp.o[0m
+[8.822s] [ 40%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[8.916s] [ 40%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c
+[8.937s] [ 42%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[9.535s] [ 44%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[9.550s] [ 46%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chapt4_interfaces/srv/detail/patrol__type_support.c.o[0m
+[9.639s] [ 48%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chapt4_interfaces/action/detail/move__type_support.c.o[0m
+[9.662s] [ 48%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_cpp
+[9.681s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.751s] [ 53%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_typesupport_introspection_c.so[0m
+[9.816s] [ 53%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c
+[9.837s] [ 55%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[10.141s] [ 57%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chapt4_interfaces/srv/patrol__type_support.cpp.o[0m
+[10.225s] [ 60%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chapt4_interfaces/action/move__type_support.cpp.o[0m
+[10.334s] [ 62%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_c.so[0m
+[10.433s] [ 62%] Built target chapt4_interfaces__rosidl_typesupport_c
+[10.440s] [ 64%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chapt4_interfaces/srv/detail/patrol__type_support.cpp.o[0m
+[10.452s] [ 66%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[10.932s] [ 68%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chapt4_interfaces/srv/patrol__type_support.cpp.o[0m
+[11.033s] [ 71%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chapt4_interfaces/action/detail/move__type_support.cpp.o[0m
+[11.546s] [ 73%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chapt4_interfaces/action/move__type_support.cpp.o[0m
+[12.477s] [ 75%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[12.703s] [ 75%] Built target chapt4_interfaces__rosidl_typesupport_introspection_cpp
+[13.019s] [ 77%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_cpp.so[0m
+[13.148s] [ 77%] Built target chapt4_interfaces__rosidl_typesupport_cpp
+[13.185s] [ 77%] Built target chapt4_interfaces
+[13.224s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[14.452s] [ 80%] Built target chapt4_interfaces__py
+[14.499s] [ 82%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chapt4_interfaces/action/_move_s.c.o[0m
+[14.499s] [ 84%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chapt4_interfaces/srv/_patrol_s.c.o[0m
+[14.861s] [ 86%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_generator_py.so[0m
+[14.967s] [ 86%] Built target chapt4_interfaces__rosidl_generator_py
+[15.017s] [ 88%] [32mBuilding C object CMakeFiles/chapt4_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[15.019s] [ 91%] [32mBuilding C object CMakeFiles/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[15.212s] [ 93%] [32m[1mLinking C shared module rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[15.228s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[15.276s] [ 95%] Built target chapt4_interfaces_s__rosidl_typesupport_fastrtps_c
+[15.293s] [ 95%] Built target chapt4_interfaces_s__rosidl_typesupport_introspection_c
+[15.321s] [ 97%] [32mBuilding C object CMakeFiles/chapt4_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[15.553s] [100%] [32m[1mLinking C shared module rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so[0m
+[15.626s] [100%] Built target chapt4_interfaces_s__rosidl_typesupport_c
+[15.649s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2
+[15.664s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces
+[15.679s] -- Install configuration: ""
+[15.679s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/rosidl_interfaces/chapt4_interfaces
+[15.680s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.json
+[15.680s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/action/Move.json
+[15.681s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.682s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.682s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.683s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__type_support.h
+[15.683s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__description.c
+[15.684s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__functions.h
+[15.684s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__type_support.c
+[15.685s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__functions.c
+[15.685s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__struct.h
+[15.685s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/move.h
+[15.686s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[15.686s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_c__visibility_control.h
+[15.686s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.686s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.h
+[15.686s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.690s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.h
+[15.690s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.c
+[15.690s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.h
+[15.690s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c
+[15.690s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__description.c
+[15.691s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.h
+[15.691s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.sh
+[15.691s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.dsv
+[15.691s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so
+[15.691s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so" to ""
+[15.691s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.692s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.692s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.692s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__rosidl_typesupport_fastrtps_c.h
+[15.692s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[15.692s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.693s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.693s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.694s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h
+[15.695s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so
+[15.695s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[15.696s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.696s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.696s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/move.hpp
+[15.696s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.696s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__type_support.hpp
+[15.697s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__builder.hpp
+[15.697s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__traits.hpp
+[15.698s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__struct.hpp
+[15.700s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[15.700s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[15.700s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.700s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.700s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.hpp
+[15.700s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__traits.hpp
+[15.701s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp
+[15.701s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__builder.hpp
+[15.701s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp
+[15.701s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.703s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.703s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.703s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/dds_fastrtps
+[15.703s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__rosidl_typesupport_fastrtps_cpp.hpp
+[15.703s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[15.704s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.704s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.706s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.707s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/dds_fastrtps
+[15.707s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp
+[15.707s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[15.708s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.708s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.709s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.709s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.709s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__type_support.c
+[15.709s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__rosidl_typesupport_introspection_c.h
+[15.712s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[15.712s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.712s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.712s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.713s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c
+[15.713s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h
+[15.713s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so
+[15.715s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[15.715s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so
+[15.716s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so" to ""
+[15.716s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[15.716s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action
+[15.717s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail
+[15.717s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__type_support.cpp
+[15.719s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/action/detail/move__rosidl_typesupport_introspection_cpp.hpp
+[15.719s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[15.719s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[15.719s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.cpp
+[15.719s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp
+[15.720s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so
+[15.720s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[15.721s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so
+[15.721s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so" to ""
+[15.722s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.sh
+[15.722s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.dsv
+[15.722s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info
+[15.722s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[15.724s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[15.725s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[15.725s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[15.726s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces
+[15.726s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.726s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action
+[15.726s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action/__init__.py
+[15.727s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action/_move.py
+[15.727s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action/_move_s.c
+[15.727s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[15.728s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so
+[15.728s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv
+[15.728s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/_patrol.py
+[15.729s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/__init__.py
+[15.732s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/_patrol_s.c
+[15.732s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/__init__.py
+[15.732s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c
+[15.732s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[15.732s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so
+[15.821s] Listing '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces'...
+[15.821s] Compiling '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/__init__.py'...
+[15.821s] Listing '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action'...
+[15.821s] Compiling '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action/__init__.py'...
+[15.821s] Compiling '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/action/_move.py'...
+[15.821s] Listing '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv'...
+[15.821s] Compiling '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/__init__.py'...
+[15.822s] Compiling '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/_patrol.py'...
+[15.827s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[15.828s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[15.828s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so
+[15.830s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[15.830s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so
+[15.830s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so" to ""
+[15.832s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so
+[15.832s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so" to ""
+[15.833s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust
+[15.833s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src
+[15.833s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/action
+[15.834s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/action/rmw.rs
+[15.834s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv.rs
+[15.834s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/action.rs
+[15.834s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv
+[15.835s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv/rmw.rs
+[15.835s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/lib.rs
+[15.835s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/Cargo.toml
+[15.835s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/build.rs
+[15.836s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.idl
+[15.836s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/action/Move.idl
+[15.836s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.srv
+[15.837s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/action/Move.action
+[15.837s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/package_run_dependencies/chapt4_interfaces
+[15.837s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/parent_prefix_path/chapt4_interfaces
+[15.837s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.sh
+[15.838s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.dsv
+[15.838s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.sh
+[15.838s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.dsv
+[15.838s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.bash
+[15.839s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.sh
+[15.839s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.zsh
+[15.839s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.dsv
+[15.839s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv
+[15.839s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/packages/chapt4_interfaces
+[15.839s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake].
+[15.839s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake
+[15.839s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake
+[15.842s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake].
+[15.842s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[15.842s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.842s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cppExport.cmake
+[15.842s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake].
+[15.842s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.842s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.842s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake].
+[15.843s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[15.843s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.844s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake].
+[15.845s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake
+[15.846s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[15.846s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake].
+[15.846s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[15.847s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.847s] -- Old export file "/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake].
+[15.848s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake
+[15.851s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[15.851s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport.cmake
+[15.851s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[15.851s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake-extras.cmake
+[15.851s] -- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.851s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.852s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[15.852s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig-version.cmake
+[15.853s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.xml
+[15.861s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces

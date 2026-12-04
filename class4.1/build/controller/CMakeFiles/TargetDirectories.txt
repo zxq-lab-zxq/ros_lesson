@@ -1,0 +1,11 @@
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/uninstall.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/controller_uninstall.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/turtle_srv.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/turtle_client.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/test.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/edit_cache.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/rebuild_cache.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/list_install_components.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/install.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/install/local.dir
+/home/zxq/ros_lesson/class4.1/build/controller/CMakeFiles/install/strip.dir

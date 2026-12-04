@@ -1,0 +1,25 @@
+[0.025s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[0.135s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_gotoxy.dir/src/class3_1.cpp.o[0m
+[13.657s] [100%] [32m[1mLinking CXX executable turtle_gotoxy[0m
+[14.207s] [100%] Built target turtle_gotoxy
+[14.238s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[14.260s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1
+[14.270s] -- Install configuration: ""
+[14.271s] -- Installing: /home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy
+[14.281s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy" to ""
+[14.281s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/package_run_dependencies/class3_1
+[14.285s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/parent_prefix_path/class3_1
+[14.285s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.sh
+[14.285s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.dsv
+[14.285s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.sh
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.dsv
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.bash
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.sh
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.zsh
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.dsv
+[14.286s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.dsv
+[14.287s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/packages/class3_1
+[14.287s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config.cmake
+[14.291s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config-version.cmake
+[14.291s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.xml
+[14.298s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1

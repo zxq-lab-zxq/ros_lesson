@@ -1,0 +1,300 @@
+[0.000000] (-) TimerEvent: {}
+[0.005183] (chapt4_interfaces) JobQueued: {'identifier': 'chapt4_interfaces', 'dependencies': OrderedDict()}
+[0.005319] (controller) JobQueued: {'identifier': 'controller', 'dependencies': OrderedDict({'chapt4_interfaces': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces'})}
+[0.005383] (chapt4_interfaces) JobStarted: {'identifier': 'chapt4_interfaces'}
+[0.022323] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'cmake'}
+[0.023034] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'build'}
+[0.023088] (chapt4_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 56255 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib:/home/zxq/ros_lesson/install/chapt4_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'TERM_PROGRAM_VERSION': '1.147.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-06fdab5e-8cef-4987-8bac-a501a92a1381.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install:/home/zxq/ros_lesson/install:/home/zxq/ros_lesson/class3.1/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '4', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 56255 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages:/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.100035] (-) TimerEvent: {}
+[0.151916] (chapt4_interfaces) StdoutLine: {'line': b'[  2%] Built target chapt4_interfaces__rs\n'}
+[0.169226] (chapt4_interfaces) StdoutLine: {'line': b'[  5%] Built target chapt4_interfaces__rosidl_generator_type_description\n'}
+[0.201674] (-) TimerEvent: {}
+[0.242051] (chapt4_interfaces) StdoutLine: {'line': b'[ 20%] Built target chapt4_interfaces__rosidl_generator_c\n'}
+[0.252816] (chapt4_interfaces) StdoutLine: {'line': b'[ 20%] Built target ament_cmake_python_copy_chapt4_interfaces\n'}
+[0.296762] (chapt4_interfaces) StdoutLine: {'line': b'[ 22%] Built target chapt4_interfaces__cpp\n'}
+[0.301915] (-) TimerEvent: {}
+[0.307152] (chapt4_interfaces) StdoutLine: {'line': b'[ 31%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.334464] (chapt4_interfaces) StdoutLine: {'line': b'[ 40%] Built target chapt4_interfaces__rosidl_typesupport_c\n'}
+[0.359543] (chapt4_interfaces) StdoutLine: {'line': b'[ 48%] Built target chapt4_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.375325] (chapt4_interfaces) StdoutLine: {'line': b'[ 57%] Built target chapt4_interfaces__rosidl_typesupport_cpp\n'}
+[0.402037] (-) TimerEvent: {}
+[0.426449] (chapt4_interfaces) StdoutLine: {'line': b'[ 65%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.475857] (chapt4_interfaces) StdoutLine: {'line': b'[ 74%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.502143] (-) TimerEvent: {}
+[0.514382] (chapt4_interfaces) StdoutLine: {'line': b'[ 74%] Built target chapt4_interfaces\n'}
+[0.564643] (chapt4_interfaces) StdoutLine: {'line': b'[ 77%] Built target chapt4_interfaces__py\n'}
+[0.602248] (-) TimerEvent: {}
+[0.607440] (chapt4_interfaces) StdoutLine: {'line': b'[ 82%] Built target chapt4_interfaces__rosidl_generator_py\n'}
+[0.686564] (chapt4_interfaces) StdoutLine: {'line': b'[ 88%] Built target chapt4_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[0.702358] (-) TimerEvent: {}
+[0.787159] (chapt4_interfaces) StdoutLine: {'line': b'[ 94%] Built target chapt4_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[0.802453] (-) TimerEvent: {}
+[0.830123] (chapt4_interfaces) StdoutLine: {'line': b'[100%] Built target chapt4_interfaces_s__rosidl_typesupport_c\n'}
+[0.874931] (chapt4_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[0.900022] (chapt4_interfaces) StdoutLine: {'line': b'writing chapt4_interfaces.egg-info/PKG-INFO\n'}
+[0.900778] (chapt4_interfaces) StdoutLine: {'line': b'writing dependency_links to chapt4_interfaces.egg-info/dependency_links.txt\n'}
+[0.901124] (chapt4_interfaces) StdoutLine: {'line': b'writing top-level names to chapt4_interfaces.egg-info/top_level.txt\n'}
+[0.902651] (-) TimerEvent: {}
+[0.981924] (chapt4_interfaces) StdoutLine: {'line': b"reading manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'\n"}
+[0.982305] (chapt4_interfaces) StdoutLine: {'line': b"writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'\n"}
+[1.003525] (-) TimerEvent: {}
+[1.020448] (chapt4_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_chapt4_interfaces_egg\n'}
+[1.054709] (chapt4_interfaces) CommandEnded: {'returncode': 0}
+[1.055164] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'install'}
+[1.075244] (chapt4_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces'], 'cwd': '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 56255 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib:/home/zxq/ros_lesson/install/chapt4_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'TERM_PROGRAM_VERSION': '1.147.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-06fdab5e-8cef-4987-8bac-a501a92a1381.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install:/home/zxq/ros_lesson/install:/home/zxq/ros_lesson/class3.1/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '4', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 56255 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages:/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.091854] (chapt4_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.092247] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/rosidl_interfaces/chapt4_interfaces\n'}
+[1.092509] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.json\n'}
+[1.092715] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.092974] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.093068] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.093439] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.093596] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.h\n'}
+[1.093677] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.093754] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.h\n'}
+[1.093829] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.c\n'}
+[1.094576] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.h\n'}
+[1.094687] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c\n'}
+[1.094777] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__description.c\n'}
+[1.094857] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.h\n'}
+[1.094935] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.sh\n'}
+[1.095476] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.dsv\n'}
+[1.096442] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so\n'}
+[1.096672] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.097107] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.097334] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.098570] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.098728] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.098824] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h\n'}
+[1.098911] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[1.098991] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.099795] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.099937] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.100023] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.100107] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.100189] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.hpp\n'}
+[1.100269] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__traits.hpp\n'}
+[1.101615] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp\n'}
+[1.101718] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__builder.hpp\n'}
+[1.101802] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp\n'}
+[1.101879] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.101953] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.102026] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.102099] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.102171] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.102244] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/dds_fastrtps\n'}
+[1.102325] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.103298] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.103434] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.103519] (-) TimerEvent: {}
+[1.103958] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.104070] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.104155] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.104233] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.104319] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c\n'}
+[1.104405] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h\n'}
+[1.104532] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[1.104621] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so\n'}
+[1.105714] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.105878] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.105966] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.106048] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.cpp\n'}
+[1.106129] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.106211] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[1.106834] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so\n'}
+[1.107273] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.sh\n'}
+[1.108476] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.dsv\n'}
+[1.108608] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info\n'}
+[1.108699] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[1.108784] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[1.108867] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[1.109239] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[1.109342] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces\n'}
+[1.109555] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.109769] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[1.109865] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so\n'}
+[1.110756] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv\n'}
+[1.110872] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/_patrol.py\n'}
+[1.110958] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/__init__.py\n'}
+[1.111039] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv/_patrol_s.c\n'}
+[1.111117] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/__init__.py\n'}
+[1.111190] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[1.112383] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.112518] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[1.166557] (chapt4_interfaces) StdoutLine: {'line': b"Listing '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces'...\n"}
+[1.166754] (chapt4_interfaces) StdoutLine: {'line': b"Listing '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/srv'...\n"}
+[1.174702] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[1.175070] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[1.175709] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.so\n'}
+[1.176411] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so\n'}
+[1.176909] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust\n'}
+[1.177244] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src\n'}
+[1.177645] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv.rs\n'}
+[1.177734] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv\n'}
+[1.178417] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv/rmw.rs\n'}
+[1.179287] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/lib.rs\n'}
+[1.181188] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/Cargo.toml\n'}
+[1.181973] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/rust/build.rs\n'}
+[1.182705] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.idl\n'}
+[1.183086] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.srv\n'}
+[1.183224] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/package_run_dependencies/chapt4_interfaces\n'}
+[1.183309] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/parent_prefix_path/chapt4_interfaces\n'}
+[1.183385] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.sh\n'}
+[1.184221] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.dsv\n'}
+[1.184666] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.sh\n'}
+[1.184761] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.dsv\n'}
+[1.184839] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.bash\n'}
+[1.185173] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.sh\n'}
+[1.185625] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.zsh\n'}
+[1.186452] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.dsv\n'}
+[1.186582] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv\n'}
+[1.186751] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/ament_index/resource_index/packages/chapt4_interfaces\n'}
+[1.186833] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake\n'}
+[1.186909] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.186983] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.188200] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.188566] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cppExport.cmake\n'}
+[1.188954] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.189549] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.190054] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.190709] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.190847] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[1.191531] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.191622] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.191700] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.191774] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[1.191850] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.192830] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport.cmake\n'}
+[1.192999] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.193095] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[1.193172] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.193247] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.193320] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.193392] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.193484] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.193562] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.193655] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[1.193743] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig.cmake\n'}
+[1.193835] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig-version.cmake\n'}
+[1.194118] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.xml\n'}
+[1.204384] (chapt4_interfaces) CommandEnded: {'returncode': 0}
+[1.204730] (-) TimerEvent: {}
+[1.237527] (chapt4_interfaces) JobEnded: {'identifier': 'chapt4_interfaces', 'rc': 0}
+[1.242865] (controller) JobStarted: {'identifier': 'controller'}
+[1.258265] (controller) JobProgress: {'identifier': 'controller', 'progress': 'cmake'}
+[1.260197] (controller) JobProgress: {'identifier': 'controller', 'progress': 'build'}
+[1.263355] (controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zxq/ros_lesson/class4.1/build/controller', '--', '-j2', '-l2'], 'cwd': '/home/zxq/ros_lesson/class4.1/build/controller', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 56255 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib:/home/zxq/ros_lesson/install/chapt4_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'TERM_PROGRAM_VERSION': '1.147.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-06fdab5e-8cef-4987-8bac-a501a92a1381.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install:/home/zxq/ros_lesson/install:/home/zxq/ros_lesson/class3.1/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '4', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class4.1/build/controller', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 56255 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages:/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.306466] (-) TimerEvent: {}
+[1.371492] (controller) StdoutLine: {'line': b'[ 50%] Built target turtle_srv\n'}
+[1.407480] (-) TimerEvent: {}
+[1.433291] (controller) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o\x1b[0m\n'}
+[1.507811] (-) TimerEvent: {}
+[1.608754] (-) TimerEvent: {}
+[1.709340] (-) TimerEvent: {}
+[1.813376] (-) TimerEvent: {}
+[1.920511] (-) TimerEvent: {}
+[2.020820] (-) TimerEvent: {}
+[2.121180] (-) TimerEvent: {}
+[2.222828] (-) TimerEvent: {}
+[2.323313] (-) TimerEvent: {}
+[2.423841] (-) TimerEvent: {}
+[2.524997] (-) TimerEvent: {}
+[2.626468] (-) TimerEvent: {}
+[2.726773] (-) TimerEvent: {}
+[2.827077] (-) TimerEvent: {}
+[2.928491] (-) TimerEvent: {}
+[3.028796] (-) TimerEvent: {}
+[3.130591] (-) TimerEvent: {}
+[3.232596] (-) TimerEvent: {}
+[3.338634] (-) TimerEvent: {}
+[3.451137] (-) TimerEvent: {}
+[3.557860] (-) TimerEvent: {}
+[3.661280] (-) TimerEvent: {}
+[3.767808] (-) TimerEvent: {}
+[3.868353] (-) TimerEvent: {}
+[3.970607] (-) TimerEvent: {}
+[4.070924] (-) TimerEvent: {}
+[4.172033] (-) TimerEvent: {}
+[4.274058] (-) TimerEvent: {}
+[4.376226] (-) TimerEvent: {}
+[4.477126] (-) TimerEvent: {}
+[4.579585] (-) TimerEvent: {}
+[4.681485] (-) TimerEvent: {}
+[4.784259] (-) TimerEvent: {}
+[4.887207] (-) TimerEvent: {}
+[4.990244] (-) TimerEvent: {}
+[5.090886] (-) TimerEvent: {}
+[5.191507] (-) TimerEvent: {}
+[5.293324] (-) TimerEvent: {}
+[5.395718] (-) TimerEvent: {}
+[5.496649] (-) TimerEvent: {}
+[5.598104] (-) TimerEvent: {}
+[5.699288] (-) TimerEvent: {}
+[5.800203] (-) TimerEvent: {}
+[5.901589] (-) TimerEvent: {}
+[6.003797] (-) TimerEvent: {}
+[6.105273] (-) TimerEvent: {}
+[6.206084] (-) TimerEvent: {}
+[6.306998] (-) TimerEvent: {}
+[6.409637] (-) TimerEvent: {}
+[6.510960] (-) TimerEvent: {}
+[6.611742] (-) TimerEvent: {}
+[6.713016] (-) TimerEvent: {}
+[6.813897] (-) TimerEvent: {}
+[6.916918] (-) TimerEvent: {}
+[7.017773] (-) TimerEvent: {}
+[7.118676] (-) TimerEvent: {}
+[7.220240] (-) TimerEvent: {}
+[7.322537] (-) TimerEvent: {}
+[7.423179] (-) TimerEvent: {}
+[7.523798] (-) TimerEvent: {}
+[7.624340] (-) TimerEvent: {}
+[7.725084] (-) TimerEvent: {}
+[7.826680] (-) TimerEvent: {}
+[7.928729] (-) TimerEvent: {}
+[8.029166] (-) TimerEvent: {}
+[8.131447] (-) TimerEvent: {}
+[8.233195] (-) TimerEvent: {}
+[8.334557] (-) TimerEvent: {}
+[8.437979] (-) TimerEvent: {}
+[8.539013] (-) TimerEvent: {}
+[8.640362] (-) TimerEvent: {}
+[8.742752] (-) TimerEvent: {}
+[8.844326] (-) TimerEvent: {}
+[8.945701] (-) TimerEvent: {}
+[9.046189] (-) TimerEvent: {}
+[9.146825] (-) TimerEvent: {}
+[9.247462] (-) TimerEvent: {}
+[9.350364] (-) TimerEvent: {}
+[9.382921] (controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable turtle_client\x1b[0m\n'}
+[9.453074] (-) TimerEvent: {}
+[9.555968] (-) TimerEvent: {}
+[9.657833] (-) TimerEvent: {}
+[9.758278] (-) TimerEvent: {}
+[9.860328] (-) TimerEvent: {}
+[9.862136] (controller) StdoutLine: {'line': b'[100%] Built target turtle_client\n'}
+[9.888534] (controller) CommandEnded: {'returncode': 0}
+[9.890621] (controller) JobProgress: {'identifier': 'controller', 'progress': 'install'}
+[9.890648] (controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zxq/ros_lesson/class4.1/build/controller'], 'cwd': '/home/zxq/ros_lesson/class4.1/build/controller', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 56255 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib:/home/zxq/ros_lesson/install/chapt4_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'TERM_PROGRAM_VERSION': '1.147.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-06fdab5e-8cef-4987-8bac-a501a92a1381.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install:/home/zxq/ros_lesson/install:/home/zxq/ros_lesson/class3.1/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '4', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-8a14f0cc1b08d531eb83255ea3764ae22aa932b5/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class4.1/build/controller', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 56255 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages:/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[9.904434] (controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.905648] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_srv\n'}
+[9.907482] (controller) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client\n'}
+[9.907853] (controller) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client" to ""\n'}
+[9.908090] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/package_run_dependencies/controller\n'}
+[9.908215] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/parent_prefix_path/controller\n'}
+[9.910784] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.sh\n'}
+[9.910928] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.dsv\n'}
+[9.911009] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.sh\n'}
+[9.911326] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.dsv\n'}
+[9.911581] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.bash\n'}
+[9.911664] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.sh\n'}
+[9.911738] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.zsh\n'}
+[9.911810] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.dsv\n'}
+[9.912037] (controller) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.dsv\n'}
+[9.912115] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/packages/controller\n'}
+[9.912188] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig.cmake\n'}
+[9.912260] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig-version.cmake\n'}
+[9.912347] (controller) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.xml\n'}
+[9.918633] (controller) CommandEnded: {'returncode': 0}
+[9.945262] (controller) JobEnded: {'identifier': 'controller', 'rc': 0}
+[9.950325] (-) EventReactorShutdown: {}

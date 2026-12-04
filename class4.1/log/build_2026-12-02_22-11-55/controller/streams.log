@@ -1,0 +1,38 @@
+[0.030s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[0.212s] [ 25%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[0.260s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[5.743s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In lambda function:
+[5.744s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:103:17:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[5.744s]   103 |                 [01;35m[Kuuid[m[K; // 避免编译器警告
+[5.744s]       |                 [01;35m[K^~~~[m[K
+[5.753s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In lambda function:
+[5.753s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:111:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.754s]   111 |             [this]([01;35m[Kconst std::shared_ptr<MoveGoalHandle> goal_handle[m[K)
+[5.754s]       |                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[10.787s] [ 75%] [32m[1mLinking CXX executable turtle_client[0m
+[11.469s] [ 75%] Built target turtle_client
+[18.651s] [100%] [32m[1mLinking CXX executable turtle_srv[0m
+[19.414s] [100%] Built target turtle_srv
+[19.439s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[19.441s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/controller
+[19.498s] -- Install configuration: ""
+[19.500s] -- Installing: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_srv
+[19.520s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_srv" to ""
+[19.524s] -- Installing: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client
+[19.531s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client" to ""
+[19.531s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[19.532s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[19.532s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.sh
+[19.532s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.dsv
+[19.533s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.sh
+[19.534s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.dsv
+[19.534s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.bash
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.sh
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.zsh
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.dsv
+[19.535s] -- Installing: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.dsv
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/packages/controller
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig.cmake
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[19.535s] -- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.xml
+[19.561s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/controller

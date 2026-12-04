@@ -1,0 +1,14 @@
+[01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:[m[K In lambda function:
+[01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:96:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >[m[K’} has no member named ‘[01m[Ksuccess[m[K’
+   96 |                 response->[01;31m[Ksuccess[m[K = Patrol::Response::SUCCESS;
+      |                           [01;31m[K^~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:[m[K In constructor ‘[01m[KTurtleGoToNode::[01;32m[KTurtleGoToNode[m[K(const std::string&)[m[K’:
+[01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:98:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kelse[m[K’
+   98 |             [01;31m[Kelse[m[K
+      |             [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:88:55:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   88 |         patrol_service_ = this->create_service<Patrol>[01;36m[K([m[K"patrol",
+      |                                                       [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/turtle_srv.dir/build.make:76: CMakeFiles/turtle_srv.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/turtle_srv.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

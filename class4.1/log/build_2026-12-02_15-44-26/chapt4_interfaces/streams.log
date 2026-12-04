@@ -1,0 +1,5 @@
+[0.032s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2
+[0.086s] [0mCMake Error: The source directory "/home/zxq/ros_lesson/class4.1/chapt4_interfaces" does not exist.
+[0.086s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.091s] gmake: *** [Makefile:829: cmake_check_build_system] Error 1
+[0.094s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2

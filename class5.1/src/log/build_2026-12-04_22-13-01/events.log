@@ -1,0 +1,107 @@
+[0.000000] (-) TimerEvent: {}
+[0.000914] (static_tf_broadcaster) JobQueued: {'identifier': 'static_tf_broadcaster', 'dependencies': OrderedDict()}
+[0.002166] (static_tf_broadcaster) JobStarted: {'identifier': 'static_tf_broadcaster'}
+[0.053421] (static_tf_broadcaster) JobProgress: {'identifier': 'static_tf_broadcaster', 'progress': 'cmake'}
+[0.057183] (static_tf_broadcaster) JobProgress: {'identifier': 'static_tf_broadcaster', 'progress': 'build'}
+[0.057279] (static_tf_broadcaster) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', '--', '-j2', '-l2'], 'cwd': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 58476 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/zxq/ros_lesson/install/chapt4_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'OLDPWD': '/home/zxq/.vscode-server', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-1c8d9800-2429-4e11-8945-9cffafcfe5ac.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/zxq/ros_lesson/class5.1/src/install:/home/zxq/ros_lesson/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '31', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 58476 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.101109] (-) TimerEvent: {}
+[0.201937] (-) TimerEvent: {}
+[0.302396] (-) TimerEvent: {}
+[0.358516] (static_tf_broadcaster) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/static_tf_broadcaster.dir/src/static_tf_broadcaster.cpp.o\x1b[0m\n'}
+[0.404135] (-) TimerEvent: {}
+[0.508803] (-) TimerEvent: {}
+[0.610504] (-) TimerEvent: {}
+[0.711347] (-) TimerEvent: {}
+[0.812546] (-) TimerEvent: {}
+[0.913667] (-) TimerEvent: {}
+[1.014273] (-) TimerEvent: {}
+[1.115142] (-) TimerEvent: {}
+[1.216299] (-) TimerEvent: {}
+[1.317069] (-) TimerEvent: {}
+[1.418103] (-) TimerEvent: {}
+[1.519096] (-) TimerEvent: {}
+[1.620560] (-) TimerEvent: {}
+[1.720931] (-) TimerEvent: {}
+[1.822231] (-) TimerEvent: {}
+[1.925069] (-) TimerEvent: {}
+[2.027982] (-) TimerEvent: {}
+[2.129005] (-) TimerEvent: {}
+[2.229669] (-) TimerEvent: {}
+[2.332532] (-) TimerEvent: {}
+[2.432864] (-) TimerEvent: {}
+[2.533682] (-) TimerEvent: {}
+[2.635979] (-) TimerEvent: {}
+[2.739962] (-) TimerEvent: {}
+[2.840572] (-) TimerEvent: {}
+[2.942318] (-) TimerEvent: {}
+[3.042699] (-) TimerEvent: {}
+[3.144423] (-) TimerEvent: {}
+[3.245960] (-) TimerEvent: {}
+[3.347098] (-) TimerEvent: {}
+[3.447447] (-) TimerEvent: {}
+[3.548961] (-) TimerEvent: {}
+[3.650515] (-) TimerEvent: {}
+[3.752065] (-) TimerEvent: {}
+[3.852488] (-) TimerEvent: {}
+[3.953023] (-) TimerEvent: {}
+[4.054073] (-) TimerEvent: {}
+[4.155662] (-) TimerEvent: {}
+[4.259014] (-) TimerEvent: {}
+[4.359962] (-) TimerEvent: {}
+[4.460960] (-) TimerEvent: {}
+[4.561628] (-) TimerEvent: {}
+[4.667409] (-) TimerEvent: {}
+[4.767851] (-) TimerEvent: {}
+[4.868503] (-) TimerEvent: {}
+[4.970183] (-) TimerEvent: {}
+[5.071598] (-) TimerEvent: {}
+[5.174470] (-) TimerEvent: {}
+[5.275021] (-) TimerEvent: {}
+[5.375575] (-) TimerEvent: {}
+[5.476167] (-) TimerEvent: {}
+[5.576773] (-) TimerEvent: {}
+[5.678012] (-) TimerEvent: {}
+[5.778571] (-) TimerEvent: {}
+[5.879997] (-) TimerEvent: {}
+[5.980567] (-) TimerEvent: {}
+[6.083204] (-) TimerEvent: {}
+[6.183897] (-) TimerEvent: {}
+[6.238085] (static_tf_broadcaster) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/13/bits/stl_tempbuf.h:61\x1b[m\x1b[K,\n'}
+[6.240233] (static_tf_broadcaster) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/13/memory:66\x1b[m\x1b[K,\n'}
+[6.240631] (static_tf_broadcaster) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:173\x1b[m\x1b[K,\n'}
+[6.243193] (static_tf_broadcaster) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster/src/static_tf_broadcaster.cpp:1\x1b[m\x1b[K:\n'}
+[6.243472] (static_tf_broadcaster) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_construct.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kvoid std::\x1b[01;32m\x1b[K_Construct\x1b[m\x1b[K(_Tp*, _Args&& ...) \x1b[35m\x1b[K[with _Tp = StaticTfBroadcaster; _Args = {const char (&)[22]}]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.243843] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/alloc_traits.h:661:19:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstatic void std::allocator_traits<std::allocator<void> >::\x1b[01;32m\x1b[Kconstruct\x1b[m\x1b[K(allocator_type&, _Up*, _Args&& ...) \x1b[35m\x1b[K[with _Up = StaticTfBroadcaster; _Args = {const char (&)[22]}; allocator_type = std::allocator<void>]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244017] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:604:39:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::\x1b[01;32m\x1b[K_Sp_counted_ptr_inplace\x1b[m\x1b[K(_Alloc, _Args&& ...) \x1b[35m\x1b[K[with _Args = {const char (&)[22]}; _Tp = StaticTfBroadcaster; _Alloc = std::allocator<void>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244126] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:971:16:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::__shared_count<_Lp>::\x1b[01;32m\x1b[K__shared_count\x1b[m\x1b[K(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) \x1b[35m\x1b[K[with _Tp = StaticTfBroadcaster; _Alloc = std::allocator<void>; _Args = {const char (&)[22]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244210] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:1712:14:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::__shared_ptr<_Tp, _Lp>::\x1b[01;32m\x1b[K__shared_ptr\x1b[m\x1b[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) \x1b[35m\x1b[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[22]}; _Tp = StaticTfBroadcaster; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244293] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:464:59:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<_Tp>::\x1b[01;32m\x1b[Kshared_ptr\x1b[m\x1b[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) \x1b[35m\x1b[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[22]}; _Tp = StaticTfBroadcaster]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244373] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:1009:14:\x1b[m\x1b[K   required from \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::\x1b[01;32m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&& ...) \x1b[35m\x1b[K[with _Tp = StaticTfBroadcaster; _Args = {const char (&)[22]}; typename enable_if<(! is_array< <template-parameter-1-1> >::value), _Tp>::type = StaticTfBroadcaster]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.244467] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster/src/static_tf_broadcaster.cpp:56:54:\x1b[m\x1b[K   required from here\n'}
+[6.244544] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/stl_construct.h:119:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot bind non-const lvalue reference of type \xe2\x80\x98\x1b[01m\x1b[Kstd::string&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>&\x1b[m\x1b[K\xe2\x80\x99} to an rvalue of type \xe2\x80\x98\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[6.244632] (static_tf_broadcaster) StderrLine: {'line': b'  119 |       \x1b[01;31m\x1b[K::new((void*)__p) _Tp(std::forward<_Args>(__args)...)\x1b[m\x1b[K;\n'}
+[6.244707] (static_tf_broadcaster) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.244781] (static_tf_broadcaster) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/13/string:54\x1b[m\x1b[K,\n'}
+[6.244854] (static_tf_broadcaster) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:18\x1b[m\x1b[K,\n'}
+[6.244954] (static_tf_broadcaster) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175\x1b[m\x1b[K:\n'}
+[6.245031] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/basic_string.h:641:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  after user-defined conversion: \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_string<_CharT, _Traits, _Alloc>::\x1b[01;32m\x1b[Kbasic_string\x1b[m\x1b[K(const _CharT*, const _Alloc&) \x1b[35m\x1b[K[with <template-parameter-2-1> = std::allocator<char>; _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>]\x1b[m\x1b[K\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.245128] (static_tf_broadcaster) StderrLine: {'line': b'  641 |       \x1b[01;36m\x1b[Kbasic_string\x1b[m\x1b[K(const _CharT* __s, const _Alloc& __a = _Alloc())\n'}
+[6.245208] (static_tf_broadcaster) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.245417] (static_tf_broadcaster) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster/src/static_tf_broadcaster.cpp:11:33:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 1 of \xe2\x80\x98\x1b[01m\x1b[KStaticTfBroadcaster::\x1b[01;32m\x1b[KStaticTfBroadcaster\x1b[m\x1b[K(std::string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.247697] (static_tf_broadcaster) StderrLine: {'line': b'   11 |     StaticTfBroadcaster(\x1b[01;36m\x1b[Kstring &name\x1b[m\x1b[K): Node(name)\n'}
+[6.248140] (static_tf_broadcaster) StderrLine: {'line': b'      |                         \x1b[01;36m\x1b[K~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.284751] (-) TimerEvent: {}
+[6.386442] (-) TimerEvent: {}
+[6.490086] (-) TimerEvent: {}
+[6.592051] (-) TimerEvent: {}
+[6.700827] (-) TimerEvent: {}
+[6.803819] (-) TimerEvent: {}
+[6.908101] (-) TimerEvent: {}
+[7.014496] (-) TimerEvent: {}
+[7.098067] (static_tf_broadcaster) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/static_tf_broadcaster.dir/build.make:76: CMakeFiles/static_tf_broadcaster.dir/src/static_tf_broadcaster.cpp.o] Error 1\n'}
+[7.101159] (static_tf_broadcaster) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/static_tf_broadcaster.dir/all] Error 2\n'}
+[7.101260] (static_tf_broadcaster) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[7.103687] (static_tf_broadcaster) CommandEnded: {'returncode': 2}
+[7.114749] (-) TimerEvent: {}
+[7.166350] (static_tf_broadcaster) JobEnded: {'identifier': 'static_tf_broadcaster', 'rc': 2}
+[7.167842] (-) EventReactorShutdown: {}

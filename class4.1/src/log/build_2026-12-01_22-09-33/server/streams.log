@@ -1,0 +1,57 @@
+[0.023s] Invoking command in '/home/zxq/ros_lesson/class4.1/src/build/server': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zxq/ros_lesson/class4.1/src/server -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class4.1/src/install/server
+[0.121s] -- The C compiler identification is GNU 13.3.0
+[0.217s] -- The CXX compiler identification is GNU 13.3.0
+[0.257s] -- Detecting C compiler ABI info
+[0.441s] -- Detecting C compiler ABI info - done
+[0.453s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.453s] -- Detecting C compile features
+[0.453s] -- Detecting C compile features - done
+[0.471s] -- Detecting CXX compiler ABI info
+[0.675s] -- Detecting CXX compiler ABI info - done
+[0.694s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.694s] -- Detecting CXX compile features
+[0.696s] -- Detecting CXX compile features - done
+[0.703s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.929s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.077s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.129s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.144s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.163s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.188s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.308s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.314s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.491s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.519s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.554s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.629s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[1.716s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.766s] -- Found chapt4_interfaces: 0.0.0 (/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[1.794s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.972s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.972s] -- Configured cppcheck include dirs: 
+[1.972s] -- Configured cppcheck exclude dirs and/or files: 
+[1.974s] -- Added test 'lint_cmake' to check CMake code style
+[1.974s] -- Added test 'uncrustify' to check C / C++ code style
+[1.974s] -- Configured uncrustify additional arguments: 
+[1.978s] -- Added test 'xmllint' to check XML markup files
+[1.981s] -- Configuring done (1.9s)
+[2.002s] -- Generating done (0.0s)
+[2.009s] -- Build files have been written to: /home/zxq/ros_lesson/class4.1/src/build/server
+[2.026s] Invoked command in '/home/zxq/ros_lesson/class4.1/src/build/server' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zxq/ros_lesson/class4.1/src/server -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class4.1/src/install/server
+[2.027s] Invoking command in '/home/zxq/ros_lesson/class4.1/src/build/server': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/src/build/server -- -j2 -l2
+[2.118s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[5.639s] [01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:[m[K In lambda function:
+[5.640s] [01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:96:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::srv::Patrol_Response_<std::allocator<void> >[m[K’} has no member named ‘[01m[Ksuccess[m[K’
+[5.640s]    96 |                 response->[01;31m[Ksuccess[m[K = Patrol::Response::SUCCESS;
+[5.641s]       |                           [01;31m[K^~~~~~~[m[K
+[5.641s] [01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:[m[K In constructor ‘[01m[KTurtleGoToNode::[01;32m[KTurtleGoToNode[m[K(const std::string&)[m[K’:
+[5.641s] [01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:98:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[Kelse[m[K’
+[5.641s]    98 |             [01;31m[Kelse[m[K
+[5.641s]       |             [01;31m[K^~~~[m[K
+[5.641s] [01m[K/home/zxq/ros_lesson/class4.1/src/server/src/server.cpp:88:55:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[5.641s]    88 |         patrol_service_ = this->create_service<Patrol>[01;36m[K([m[K"patrol",
+[5.641s]       |                                                       [01;36m[K^[m[K
+[8.936s] gmake[2]: *** [CMakeFiles/turtle_srv.dir/build.make:76: CMakeFiles/turtle_srv.dir/src/server.cpp.o] Error 1
+[8.937s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/turtle_srv.dir/all] Error 2
+[8.937s] gmake: *** [Makefile:146: all] Error 2
+[8.943s] Invoked command in '/home/zxq/ros_lesson/class4.1/src/build/server' returned '2': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/class4.1/src/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/src/build/server -- -j2 -l2

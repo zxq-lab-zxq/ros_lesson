@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[100%] [32m[1mLinking CXX executable turtle_srv[0m
+[100%] Built target turtle_srv
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/lib/server/turtle_srv
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/src/install/server/lib/server/turtle_srv" to ""
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/ament_index/resource_index/package_run_dependencies/server
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/ament_index/resource_index/parent_prefix_path/server
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/environment/ament_prefix_path.sh
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/environment/ament_prefix_path.dsv
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/environment/path.sh
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/environment/path.dsv
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/local_setup.bash
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/local_setup.sh
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/local_setup.zsh
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/package.dsv
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/ament_index/resource_index/packages/server
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/cmake/serverConfig.cmake
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/cmake/serverConfig-version.cmake
+-- Installing: /home/zxq/ros_lesson/class4.1/src/install/server/share/server/package.xml

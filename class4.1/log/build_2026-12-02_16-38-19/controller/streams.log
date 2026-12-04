@@ -1,0 +1,20 @@
+[0.048s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[0.220s] [ 50%] Built target turtle_client
+[0.238s] [ 75%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[4.234s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:153:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kacos[m[K’ in namespace ‘[01m[Krclcpp[m[K’ does not name a type
+[4.235s]   153 |     rclcpp::[01;31m[Kacos[m[K::OnSetParametersCallbackHandle::SharedPtr param_callback_handle_;
+[4.235s]       |             [01;31m[K^~~~[m[K
+[4.265s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In constructor ‘[01m[KTurtleGoToNode::[01;32m[KTurtleGoToNode[m[K(const std::string&)[m[K’:
+[4.265s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:96:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_callback_handle_[m[K’ was not declared in this scope
+[4.265s]    96 |         [01;31m[Kparam_callback_handle_[m[K = this->add_on_set_parameters_callback(
+[4.266s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.266s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:97:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_callback[m[K’ is not a member of ‘[01m[KTurtleGoToNode[m[K’
+[4.266s]    97 |             std::bind(&TurtleGoToNode::[01;31m[Kparam_callback[m[K, this, std::placeholders::_1));
+[4.266s]       |                                        [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.266s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:100:9:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[4.266s]   100 |         [01;31m[K{[m[K
+[4.266s]       |         [01;31m[K^[m[K
+[7.972s] gmake[2]: *** [CMakeFiles/turtle_srv.dir/build.make:76: CMakeFiles/turtle_srv.dir/src/server.cpp.o] Error 1
+[7.974s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_srv.dir/all] Error 2
+[7.975s] gmake: *** [Makefile:146: all] Error 2
+[7.980s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '2': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2

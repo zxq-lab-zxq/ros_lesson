@@ -1,0 +1,80 @@
+[0.028s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[0.208s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.718s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.861s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.897s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.939s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.006s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.279s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.290s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.473s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.723s] -- Found rclcpp_action: 28.1.23 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.824s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[1.869s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.961s] -- Found chapt4_interfaces: 0.0.0 (/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[1.995s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.118s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.118s] -- Configured cppcheck include dirs: 
+[2.118s] -- Configured cppcheck exclude dirs and/or files: 
+[2.120s] -- Added test 'lint_cmake' to check CMake code style
+[2.121s] -- Added test 'uncrustify' to check C / C++ code style
+[2.121s] -- Configured uncrustify additional arguments: 
+[2.122s] -- Added test 'xmllint' to check XML markup files
+[2.127s] -- Configuring done (2.0s)
+[2.177s] -- Generating done (0.0s)
+[2.188s] -- Build files have been written to: /home/zxq/ros_lesson/class4.1/build/controller
+[2.280s] [ 25%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[2.283s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[10.435s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In member function ‘[01m[Kvoid PatrolClient::[01;32m[Ksend_patrol_goal[m[K()[m[K’:
+[10.435s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:120:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::Client<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::Client<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::Client<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kwait_for_service[m[K’
+[10.435s]   120 |         while(!move_client_->[01;31m[Kwait_for_service[m[K(1s)) {
+[10.436s]       |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[10.437s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:130:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_x[m[K’
+[10.437s]   130 |         goal_msg.[01;31m[Ktarget_x[m[K = static_cast<float>(rand() % 15); // 随机生成目标点 x 坐标
+[10.437s]       |                  [01;31m[K^~~~~~~~[m[K
+[10.437s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:131:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_y[m[K’
+[10.437s]   131 |         goal_msg.[01;31m[Ktarget_y[m[K = static_cast<float>(rand() % 15); // 随机生成目标点 y 坐标
+[10.437s]       |                  [01;31m[K^~~~~~~~[m[K
+[10.439s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[10.439s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[10.439s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175[m[K,
+[10.439s]                  from [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:5[m[K:
+[10.439s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:132:87:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_x[m[K’
+[10.439s]   132 |         RCLCPP_INFO(this->get_logger(), "Sending patrol goal: (%.2f, %.2f)", goal_msg.[01;31m[Ktarget_x[m[K, goal_msg.target_y);
+[10.439s]       |                                                                                       [01;31m[K^~~~~~~~[m[K
+[10.441s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:132:106:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_y[m[K’
+[10.441s]   132 |         RCLCPP_INFO(this->get_logger(), "Sending patrol goal: (%.2f, %.2f)", goal_msg.target_x, goal_msg.[01;31m[Ktarget_y[m[K);
+[10.441s]       |                                                                                                          [01;31m[K^~~~~~~~[m[K
+[10.454s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[10.454s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:141:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ was not declared in this scope; did you mean ‘[01m[Kgoalhandle[m[K’?
+[10.454s]   141 |                 if (![01;31m[Kgoal_handle[m[K) {
+[10.454s]       |                      [01;31m[K^~~~~~~~~~~[m[K
+[10.454s]       |                      [32m[Kgoalhandle[m[K
+[10.457s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:138:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoalhandle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.457s]   138 |             [this]([01;35m[Kconst MoveGoalHandle::SharedPtr & goalhandle[m[K)
+[10.457s]       |                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[10.464s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[10.465s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:159:138:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<const chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = const struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’ {aka ‘[01m[Kconst struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kcurrent_x[m[K’
+[10.465s]   159 |                 RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 500, "[Feedback] Current position: (%.2f, %.2f)", feedback->[01;31m[Kcurrent_x[m[K, feedback->current_y);
+[10.465s]       |                                                                                                                                          [01;31m[K^~~~~~~~~[m[K
+[10.465s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:159:159:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<const chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = const struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’ {aka ‘[01m[Kconst struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kcurrent_y[m[K’
+[10.465s]   159 |                 RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 500, "[Feedback] Current position: (%.2f, %.2f)", feedback->current_x, feedback->[01;31m[Kcurrent_y[m[K);
+[10.465s]       |                                                                                                                                                               [01;31m[K^~~~~~~~~[m[K
+[10.467s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[10.467s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:168:120:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::action::Move_Result_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kfinal_x[m[K’
+[10.467s]   168 |                         RCLCPP_INFO(this->get_logger(), "Goal succeeded! Final position: (%.2f, %.2f)", result.result->[01;31m[Kfinal_x[m[K, result.result->final_y);
+[10.467s]       |                                                                                                                        [01;31m[K^~~~~~~[m[K
+[10.468s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:168:144:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::action::Move_Result_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kfinal_y[m[K’
+[10.468s]   168 |                         RCLCPP_INFO(this->get_logger(), "Goal succeeded! Final position: (%.2f, %.2f)", result.result->final_x, result.result->[01;31m[Kfinal_y[m[K);
+[10.468s]       |                                                                                                                                                [01;31m[K^~~~~~~[m[K
+[10.473s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In member function ‘[01m[Kvoid PatrolClient::[01;32m[Ksend_patrol_goal[m[K()[m[K’:
+[10.474s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:181:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[10.474s]   181 |     [01;31m[K}[m[K
+[10.474s]       |     [01;31m[K^[m[K
+[12.878s] gmake[2]: *** [CMakeFiles/turtle_client.dir/build.make:76: CMakeFiles/turtle_client.dir/src/client.cpp.o] Error 1
+[12.879s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/turtle_client.dir/all] Error 2
+[12.879s] gmake[1]: *** Waiting for unfinished jobs....
+[21.763s] [ 75%] [32m[1mLinking CXX executable turtle_srv[0m
+[22.424s] [ 75%] Built target turtle_srv
+[22.427s] gmake: *** [Makefile:146: all] Error 2
+[22.430s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '2': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2

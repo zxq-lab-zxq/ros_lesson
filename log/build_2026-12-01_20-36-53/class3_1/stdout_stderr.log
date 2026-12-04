@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/turtle_gotoxy.dir/src/class3_1.cpp.o[0m
+[100%] [32m[1mLinking CXX executable turtle_gotoxy[0m
+[100%] Built target turtle_gotoxy
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy" to ""
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/package_run_dependencies/class3_1
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/parent_prefix_path/class3_1
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.sh
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.dsv
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.sh
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.dsv
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.bash
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.sh
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.zsh
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.dsv
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/packages/class3_1
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config.cmake
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config-version.cmake
+-- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.xml

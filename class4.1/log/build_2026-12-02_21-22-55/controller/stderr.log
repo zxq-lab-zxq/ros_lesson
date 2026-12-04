@@ -1,0 +1,45 @@
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In member function ‘[01m[Kvoid PatrolClient::[01;32m[Ksend_patrol_goal[m[K()[m[K’:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:120:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::Client<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::Client<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::Client<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kwait_for_service[m[K’
+  120 |         while(!move_client_->[01;31m[Kwait_for_service[m[K(1s)) {
+      |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:130:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_x[m[K’
+  130 |         goal_msg.[01;31m[Ktarget_x[m[K = static_cast<float>(rand() % 15); // 随机生成目标点 x 坐标
+      |                  [01;31m[K^~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:131:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_y[m[K’
+  131 |         goal_msg.[01;31m[Ktarget_y[m[K = static_cast<float>(rand() % 15); // 随机生成目标点 y 坐标
+      |                  [01;31m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175[m[K,
+                 from [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:5[m[K:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:132:87:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_x[m[K’
+  132 |         RCLCPP_INFO(this->get_logger(), "Sending patrol goal: (%.2f, %.2f)", goal_msg.[01;31m[Ktarget_x[m[K, goal_msg.target_y);
+      |                                                                                       [01;31m[K^~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:132:106:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct chapt4_interfaces::action::Move_Goal_<std::allocator<void> >[m[K’ has no member named ‘[01m[Ktarget_y[m[K’
+  132 |         RCLCPP_INFO(this->get_logger(), "Sending patrol goal: (%.2f, %.2f)", goal_msg.target_x, goal_msg.[01;31m[Ktarget_y[m[K);
+      |                                                                                                          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:141:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ was not declared in this scope; did you mean ‘[01m[Kgoalhandle[m[K’?
+  141 |                 if (![01;31m[Kgoal_handle[m[K) {
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+      |                      [32m[Kgoalhandle[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:138:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoalhandle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  138 |             [this]([01;35m[Kconst MoveGoalHandle::SharedPtr & goalhandle[m[K)
+      |                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:159:138:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<const chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = const struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’ {aka ‘[01m[Kconst struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kcurrent_x[m[K’
+  159 |                 RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 500, "[Feedback] Current position: (%.2f, %.2f)", feedback->[01;31m[Kcurrent_x[m[K, feedback->current_y);
+      |                                                                                                                                          [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:159:159:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<const chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = const struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’ {aka ‘[01m[Kconst struct chapt4_interfaces::action::Move_Feedback_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kcurrent_y[m[K’
+  159 |                 RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 500, "[Feedback] Current position: (%.2f, %.2f)", feedback->current_x, feedback->[01;31m[Kcurrent_y[m[K);
+      |                                                                                                                                                               [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:[m[K In lambda function:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:168:120:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::action::Move_Result_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kfinal_x[m[K’
+  168 |                         RCLCPP_INFO(this->get_logger(), "Goal succeeded! Final position: (%.2f, %.2f)", result.result->[01;31m[Kfinal_x[m[K, result.result->final_y);
+      |                                                                                                                        [01;31m[K^~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:168:144:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<chapt4_interfaces::action::Move_Result_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct chapt4_interfaces::action::Move_Result_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kfinal_y[m[K’
+  168 |                         RCLCPP_INFO(this->get_logger(), "Goal succeeded! Final position: (%.2f, %.2f)", result.result->final_x, result.result->[01;31m[Kfinal_y[m[K);
+      |                                                                                                                                                [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/turtle_client.dir/build.make:76: CMakeFiles/turtle_client.dir/src/client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/turtle_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

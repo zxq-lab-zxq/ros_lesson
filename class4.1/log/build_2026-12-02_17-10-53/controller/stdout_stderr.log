@@ -1,0 +1,74 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[ 75%] Built target turtle_srv
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:124:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kp[m[K’ does not name a type
+  124 |                     [01;31m[Kp[m[K.value.double_value = param.as_double();
+      |                     [01;31m[K^[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:125:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kbreak[m[K’
+  125 |                     [01;31m[Kbreak[m[K;
+      |                     [01;31m[K^~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:126:17:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kcase[m[K’
+  126 |                 [01;31m[Kcase[m[K rclcpp::ParameterType::PARAMETER_INTEGER:
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:128:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kbreak[m[K’
+  128 |                     [01;31m[Kbreak[m[K;
+      |                     [01;31m[K^~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:129:17:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kcase[m[K’
+  129 |                 [01;31m[Kcase[m[K rclcpp::ParameterType::PARAMETER_STRING:
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:131:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kbreak[m[K’
+  131 |                     [01;31m[Kbreak[m[K;
+      |                     [01;31m[K^~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:132:17:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kdefault[m[K’
+  132 |                 [01;31m[Kdefault[m[K:
+      |                 [01;31m[K^~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175[m[K,
+                 from [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:5[m[K:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:133:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+  133 |                     [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "Unsupported parameter type for '%s'", param.get_name().c_str());
+      |                     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:134:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kcontinue[m[K’
+  134 |                     [01;31m[Kcontinue[m[K;
+      |                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:135:13:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  135 |             [01;31m[K}[m[K
+      |             [01;31m[K^[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:136:13:[m[K [01;31m[Kerror: [m[K‘[01m[Krequest[m[K’ does not name a type
+  136 |             [01;31m[Krequest[m[K->parameters.push_back(p);
+      |             [01;31m[K^~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:137:9:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  137 |         [01;31m[K}[m[K
+      |         [01;31m[K^[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:140:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+  140 |         [01;31m[Kwhile[m[K(!param_client->wait_for_service(1s)) {
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:148:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_client[m[K’ was not declared in this scope
+  148 |         auto future = [01;31m[Kparam_client[m[K->async_send_request(request);
+      |                       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:148:56:[m[K [01;31m[Kerror: [m[K‘[01m[Krequest[m[K’ was not declared in this scope
+  148 |         auto future = param_client->async_send_request([01;31m[Krequest[m[K);
+      |                                                        [01;31m[K^~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:149:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  149 |         [01;31m[Kif[m[K (rclcpp::spin_until_future_complete(this->get_node_base_interface(), future) == rclcpp::FutureReturnCode::SUCCESS) {
+      |         [01;31m[K^~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:151:11:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  151 |         } [01;31m[Kelse[m[K {
+      |           [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:155:5:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  155 |     [01;31m[K}[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:157:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kprivate[m[K’
+  157 | [01;31m[Kprivate[m[K:
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:160:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  160 | [01;31m[K}[m[K;
+      | [01;31m[K^[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:162:5:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’
+  162 | int [01;31m[Kmain[m[K(int argc, char * argv[])
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/client.cpp:117:5:[m[K [01;36m[Knote: [m[K‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’ previously defined here
+  117 | int [01;36m[Kmain[m[K(int argc, char * argv[])
+      |     [01;36m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/turtle_client.dir/build.make:76: CMakeFiles/turtle_client.dir/src/client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/turtle_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

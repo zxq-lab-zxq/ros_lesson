@@ -1,0 +1,21 @@
+[0.029s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class3.1/class3_1 -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/install/class3_1
+[0.044s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.479s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.551s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.578s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.637s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.676s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.837s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.842s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.988s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.169s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.241s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[1.468s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:77 (message):
+[1.468s]   ament_target_dependencies() the passed package name 'turtlsim' was not
+[1.468s]   found before
+[1.468s] Call Stack (most recent call first):
+[1.468s]   CMakeLists.txt:18 (ament_target_dependencies)
+[1.469s] 
+[1.469s] [0m
+[1.469s] -- Configuring incomplete, errors occurred!
+[1.483s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class3.1/class3_1 -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/install/class3_1

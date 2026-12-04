@@ -1,0 +1,24 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[ 75%] Built target turtle_srv
+[100%] [32m[1mLinking CXX executable turtle_client[0m
+[100%] Built target turtle_client
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_srv
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_srv" to ""
+-- Installing: /home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class4.1/install/controller/lib/controller/turtle_client" to ""
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.sh
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.sh
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/environment/path.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.bash
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.sh
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.zsh
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/ament_index/resource_index/packages/controller
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig.cmake
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/cmake/controllerConfig-version.cmake
+-- Up-to-date: /home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.xml

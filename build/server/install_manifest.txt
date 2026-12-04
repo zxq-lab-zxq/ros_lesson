@@ -1,0 +1,16 @@
+/home/zxq/ros_lesson/install/server/lib/server/turtle_srv
+/home/zxq/ros_lesson/install/server/share/ament_index/resource_index/package_run_dependencies/server
+/home/zxq/ros_lesson/install/server/share/ament_index/resource_index/parent_prefix_path/server
+/home/zxq/ros_lesson/install/server/share/server/environment/ament_prefix_path.sh
+/home/zxq/ros_lesson/install/server/share/server/environment/ament_prefix_path.dsv
+/home/zxq/ros_lesson/install/server/share/server/environment/path.sh
+/home/zxq/ros_lesson/install/server/share/server/environment/path.dsv
+/home/zxq/ros_lesson/install/server/share/server/local_setup.bash
+/home/zxq/ros_lesson/install/server/share/server/local_setup.sh
+/home/zxq/ros_lesson/install/server/share/server/local_setup.zsh
+/home/zxq/ros_lesson/install/server/share/server/local_setup.dsv
+/home/zxq/ros_lesson/install/server/share/server/package.dsv
+/home/zxq/ros_lesson/install/server/share/ament_index/resource_index/packages/server
+/home/zxq/ros_lesson/install/server/share/server/cmake/serverConfig.cmake
+/home/zxq/ros_lesson/install/server/share/server/cmake/serverConfig-version.cmake
+/home/zxq/ros_lesson/install/server/share/server/package.xml

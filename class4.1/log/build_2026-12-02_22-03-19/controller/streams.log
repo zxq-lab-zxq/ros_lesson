@@ -1,0 +1,111 @@
+[0.027s] Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[0.207s] [ 50%] Built target turtle_client
+[0.209s] [ 75%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[4.148s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In lambda function:
+[4.148s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:103:17:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[4.148s]   103 |                 [01;35m[Kuuid[m[K; // 避免编译器警告
+[4.148s]       |                 [01;35m[K^~~~[m[K
+[4.152s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In lambda function:
+[4.153s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:111:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal_handle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.153s]   111 |             [this]([01;35m[Kconst std::shared_ptr<MoveGoalHandle> goal_handle[m[K)
+[4.153s]       |                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[4.170s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In constructor ‘[01m[KTurtleGoToNode::[01;32m[KTurtleGoToNode[m[K(const std::string&)[m[K’:
+[4.170s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:98:58:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kcreate_server<Move>(TurtleGoToNode*, const char [5], TurtleGoToNode::TurtleGoToNode(const std::string&)::<lambda(const rclcpp_action::GoalUUID&, std::shared_ptr<const chapt4_interfaces::action::Move_Goal_<std::allocator<void> > >)>, TurtleGoToNode::TurtleGoToNode(const std::string&)::<lambda(std::shared_ptr<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move> >)>, TurtleGoToNode::TurtleGoToNode(const std::string&)::<lambda(std::shared_ptr<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move> >)>)[m[K’
+[4.170s]    98 |         move_server_ = [01;31m[Krclcpp_action::create_server<Move>([m[K
+[4.170s]       |                        [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[4.170s]    99 | [01;31m[K            this,[m[K
+[4.170s]       |             [01;31m[K~~~~~[m[K                                         
+[4.170s]   100 | [01;31m[K            "move",[m[K
+[4.170s]       |             [01;31m[K~~~~~~~[m[K                                       
+[4.170s]   101 | [01;31m[K            [this](const rclcpp_action::GoalUUID & uuid, std::shared_ptr<const Move::Goal> goal)[m[K
+[4.170s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.170s]   102 | [01;31m[K            {[m[K
+[4.170s]       |             [01;31m[K~[m[K                                             
+[4.170s]   103 | [01;31m[K                uuid; // 避免编译器警告[m[K
+[4.170s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K                   
+[4.170s]   104 | [01;31m[K                RCLCPP_INFO(this->get_logger(), "Received goal request: (%.2f, %.2f)", goal->x, goal->y);[m[K
+[4.170s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.170s]   105 | [01;31m[K                if(goal->x <= 0.0 || goal->x >= 12.0 || goal->y <= 0.0 || goal->y >= 12.0) {[m[K
+[4.170s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.170s]   106 | [01;31m[K                    RCLCPP_WARN(this->get_logger(), "Goal out of bounds: (%.2f, %.2f)", goal->x, goal->y);[m[K
+[4.171s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   107 | [01;31m[K                    return rclcpp_action::GoalResponse::REJECT;[m[K
+[4.171s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   108 | [01;31m[K                }[m[K
+[4.171s]       |                 [01;31m[K~[m[K                                         
+[4.171s]   109 | [01;31m[K                return rclcpp_action::GoalResponse::ACCEPT_AND_EXECUTE;[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   110 | [01;31m[K            },[m[K
+[4.171s]       |             [01;31m[K~~[m[K                                            
+[4.171s]   111 | [01;31m[K            [this](const std::shared_ptr<MoveGoalHandle> goal_handle)[m[K
+[4.171s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   112 | [01;31m[K            {[m[K
+[4.171s]       |             [01;31m[K~[m[K                                             
+[4.171s]   113 | [01;31m[K                RCLCPP_INFO(this->get_logger(), "Goal canceled");[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   114 | [01;31m[K                return rclcpp_action::CancelResponse::ACCEPT;[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   115 | [01;31m[K            },[m[K
+[4.171s]       |             [01;31m[K~~[m[K                                            
+[4.171s]   116 | [01;31m[K            [this](const std::shared_ptr<MoveGoalHandle> goal_handle)[m[K
+[4.171s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   117 | [01;31m[K            {[m[K
+[4.171s]       |             [01;31m[K~[m[K                                             
+[4.171s]   118 | [01;31m[K                std::thread([this, goal_handle]() {[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K       
+[4.171s]   119 | [01;31m[K                    execute_move(goal_handle);[m[K
+[4.171s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K            
+[4.171s]   120 | [01;31m[K                }).detach();[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~[m[K                              
+[4.171s]   121 | [01;31m[K                //std::thread(std::bind(&TurtleGoToNode::execute_move, this, goal_handle)).detach();[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.171s]   122 | [01;31m[K                //lambda或者bind，两种写法都可以[m[K
+[4.171s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K          
+[4.171s]   123 | [01;31m[K            }[m[K
+[4.171s]       |             [01;31m[K~[m[K                                             
+[4.172s]   124 | 
+[4.172s]       |                                                           
+[4.172s]   125 | [01;31m[K        )[m[K;
+[4.172s]       |         [01;31m[K~[m[K                                                 
+[4.172s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:39[m[K,
+[4.173s]                  from [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:8[m[K:
+[4.173s] [01m[K/opt/ros/jazzy/include/rclcpp_action/rclcpp_action/create_server.hpp:58:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ActionT> typename rclcpp_action::Server<ActionT>::SharedPtr rclcpp_action::[01;32m[Kcreate_server[m[K(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr, rclcpp::node_interfaces::NodeClockInterface::SharedPtr, rclcpp::node_interfaces::NodeLoggingInterface::SharedPtr, rclcpp::node_interfaces::NodeWaitablesInterface::SharedPtr, const std::string&, typename Server<ActionT>::GoalCallback, typename Server<ActionT>::CancelCallback, typename Server<ActionT>::AcceptedCallback, const rcl_action_server_options_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[4.173s]    58 | [01;36m[Kcreate_server[m[K(
+[4.173s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[4.173s] [01m[K/opt/ros/jazzy/include/rclcpp_action/rclcpp_action/create_server.hpp:58:1:[m[K [01;36m[Knote: [m[K  candidate expects 8 arguments, 5 provided
+[4.173s] [01m[K/opt/ros/jazzy/include/rclcpp_action/rclcpp_action/create_server.hpp:132:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ActionT, class NodeT> typename rclcpp_action::Server<ActionT>::SharedPtr rclcpp_action::[01;32m[Kcreate_server[m[K(NodeT, const std::string&, typename Server<ActionT>::GoalCallback, typename Server<ActionT>::CancelCallback, typename Server<ActionT>::AcceptedCallback, const rcl_action_server_options_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[4.173s]   132 | [01;36m[Kcreate_server[m[K(
+[4.173s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[4.173s] [01m[K/opt/ros/jazzy/include/rclcpp_action/rclcpp_action/create_server.hpp:132:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[4.173s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:111:13:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[K<lambda closure object>TurtleGoToNode::TurtleGoToNode(const std::string&)::<lambda(std::shared_ptr<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move> >)>{((TurtleGoToNode*)this)}[m[K’ (type ‘[01m[KTurtleGoToNode::TurtleGoToNode(const std::string&)::<lambda(std::shared_ptr<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move> >)>[m[K’) to type ‘[01m[Krclcpp_action::Server<chapt4_interfaces::action::Move>::CancelCallback[m[K’ {aka ‘[01m[Kstd::function<rclcpp_action::CancelResponse(std::shared_ptr<rclcpp_action::ServerGoalHandle<chapt4_interfaces::action::Move> >)>[m[K’}
+[4.173s]   111 |             [01;36m[K[this](const std::shared_ptr<MoveGoalHandle> goal_handle)[m[K
+[4.173s]       |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.173s]   112 | [01;36m[K            {[m[K
+[4.173s]       |             [01;36m[K~[m[K
+[4.173s]   113 | [01;36m[K                RCLCPP_INFO(this->get_logger(), "Goal canceled");[m[K
+[4.173s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.173s]   114 | [01;36m[K                return rclcpp_action::CancelResponse::ACCEPT;[m[K
+[4.173s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.173s]   115 | [01;36m[K            }[m[K,
+[4.173s]       |             [01;36m[K~[m[K
+[4.186s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In member function ‘[01m[Kvoid TurtleGoToNode::[01;32m[Kexecute_move[m[K(std::shared_ptr<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move> >)[m[K’:
+[4.186s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:184:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kget_goal[m[K’; did you mean ‘[01m[Kget_goal_id[m[K’?
+[4.186s]   184 |         auto goal = goal_handle->[01;31m[Kget_goal[m[K();
+[4.187s]       |                                  [01;31m[K^~~~~~~~[m[K
+[4.187s]       |                                  [32m[Kget_goal_id[m[K
+[4.191s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:198:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kis_canceling[m[K’
+[4.191s]   198 |             if (goal_handle->[01;31m[Kis_canceling[m[K())
+[4.192s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.192s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:204:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kcanceled[m[K’
+[4.192s]   204 |                 goal_handle->[01;31m[Kcanceled[m[K(result);
+[4.192s]       |                              [01;31m[K^~~~~~~~[m[K
+[4.192s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:212:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Kpublish_feedback[m[K’
+[4.192s]   212 |             goal_handle->[01;31m[Kpublish_feedback[m[K(feedback);
+[4.193s]       |                          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[4.193s] [01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:221:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’ {aka ‘[01m[Kclass rclcpp_action::ClientGoalHandle<chapt4_interfaces::action::Move>[m[K’} has no member named ‘[01m[Ksucceed[m[K’
+[4.193s]   221 |         goal_handle->[01;31m[Ksucceed[m[K(result);
+[4.193s]       |                      [01;31m[K^~~~~~~[m[K
+[8.744s] gmake[2]: *** [CMakeFiles/turtle_srv.dir/build.make:76: CMakeFiles/turtle_srv.dir/src/server.cpp.o] Error 1
+[8.746s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_srv.dir/all] Error 2
+[8.746s] gmake: *** [Makefile:146: all] Error 2
+[8.747s] Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '2': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2

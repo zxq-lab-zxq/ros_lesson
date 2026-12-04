@@ -1,0 +1,16 @@
+/home/zxq/ros_lesson/class3.1/install/class3_1/lib/class3_1/turtle_circle
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/ament_index/resource_index/package_run_dependencies/class3_1
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/ament_index/resource_index/parent_prefix_path/class3_1
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/environment/ament_prefix_path.sh
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/environment/ament_prefix_path.dsv
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/environment/path.sh
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/environment/path.dsv
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/local_setup.bash
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/local_setup.sh
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/local_setup.zsh
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/local_setup.dsv
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/package.dsv
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/ament_index/resource_index/packages/class3_1
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/cmake/class3_1Config.cmake
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/cmake/class3_1Config-version.cmake
+/home/zxq/ros_lesson/class3.1/install/class3_1/share/class3_1/package.xml

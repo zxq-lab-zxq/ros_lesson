@@ -1,0 +1,65 @@
+[0.016s] Invoking command in '/home/zxq/ros_lesson/build/server': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zxq/ros_lesson/class4.1/src/server -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/install/server
+[0.109s] -- The C compiler identification is GNU 13.3.0
+[0.201s] -- The CXX compiler identification is GNU 13.3.0
+[0.252s] -- Detecting C compiler ABI info
+[0.431s] -- Detecting C compiler ABI info - done
+[0.451s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.452s] -- Detecting C compile features
+[0.452s] -- Detecting C compile features - done
+[0.468s] -- Detecting CXX compiler ABI info
+[0.669s] -- Detecting CXX compiler ABI info - done
+[0.690s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.691s] -- Detecting CXX compile features
+[0.693s] -- Detecting CXX compile features - done
+[0.700s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.050s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.232s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.287s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.301s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.322s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.350s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.494s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.497s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.755s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.794s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.864s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.004s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[2.096s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.149s] -- Found chapt4_interfaces: 0.0.0 (/home/zxq/ros_lesson/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[2.177s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.354s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.354s] -- Configured cppcheck include dirs: 
+[2.354s] -- Configured cppcheck exclude dirs and/or files: 
+[2.354s] -- Added test 'lint_cmake' to check CMake code style
+[2.357s] -- Added test 'uncrustify' to check C / C++ code style
+[2.358s] -- Configured uncrustify additional arguments: 
+[2.358s] -- Added test 'xmllint' to check XML markup files
+[2.362s] -- Configuring done (2.3s)
+[2.385s] -- Generating done (0.0s)
+[2.392s] -- Build files have been written to: /home/zxq/ros_lesson/build/server
+[2.412s] Invoked command in '/home/zxq/ros_lesson/build/server' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zxq/ros_lesson/class4.1/src/server -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/install/server
+[2.413s] Invoking command in '/home/zxq/ros_lesson/build/server': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/build/server -- -j2 -l2
+[2.515s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_srv.dir/src/server.cpp.o[0m
+[15.571s] [100%] [32m[1mLinking CXX executable turtle_srv[0m
+[16.240s] [100%] Built target turtle_srv
+[16.280s] Invoked command in '/home/zxq/ros_lesson/build/server' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/build/server -- -j2 -l2
+[16.281s] Invoking command in '/home/zxq/ros_lesson/build/server': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zxq/ros_lesson/build/server
+[16.309s] -- Install configuration: ""
+[16.309s] -- Installing: /home/zxq/ros_lesson/install/server/lib/server/turtle_srv
+[16.318s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/install/server/lib/server/turtle_srv" to ""
+[16.320s] -- Installing: /home/zxq/ros_lesson/install/server/share/ament_index/resource_index/package_run_dependencies/server
+[16.323s] -- Installing: /home/zxq/ros_lesson/install/server/share/ament_index/resource_index/parent_prefix_path/server
+[16.323s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/environment/ament_prefix_path.sh
+[16.325s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/environment/ament_prefix_path.dsv
+[16.327s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/environment/path.sh
+[16.328s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/environment/path.dsv
+[16.329s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/local_setup.bash
+[16.333s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/local_setup.sh
+[16.333s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/local_setup.zsh
+[16.335s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/local_setup.dsv
+[16.338s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/package.dsv
+[16.341s] -- Installing: /home/zxq/ros_lesson/install/server/share/ament_index/resource_index/packages/server
+[16.341s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/cmake/serverConfig.cmake
+[16.344s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/cmake/serverConfig-version.cmake
+[16.345s] -- Installing: /home/zxq/ros_lesson/install/server/share/server/package.xml
+[16.353s] Invoked command in '/home/zxq/ros_lesson/build/server' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zxq/ros_lesson/build/server

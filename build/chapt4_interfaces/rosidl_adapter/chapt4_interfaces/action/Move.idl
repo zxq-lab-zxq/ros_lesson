@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from chapt4_interfaces/action/Move.action
+// generated code does not contain a copyright notice
+
+
+module chapt4_interfaces {
+  module action {
+    struct Move_Goal {
+      boolean enable;
+
+      float x;
+
+      float y;
+    };
+    struct Move_Result {
+      boolean finish;
+
+      float x;
+
+      float y;
+    };
+    struct Move_Feedback {
+      float x;
+
+      float y;
+    };
+  };
+};

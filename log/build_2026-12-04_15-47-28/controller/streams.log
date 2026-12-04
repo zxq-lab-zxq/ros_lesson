@@ -1,0 +1,53 @@
+[0.049s] Invoking command in '/home/zxq/ros_lesson/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[0.140s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.684s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.753s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.771s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.804s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.849s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.129s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.149s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.432s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.554s] -- Found rclcpp_action: 28.1.23 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.657s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[1.682s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.756s] -- Found chapt4_interfaces: 0.0.0 (/home/zxq/ros_lesson/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[1.800s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.943s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.945s] -- Configured cppcheck include dirs: 
+[1.945s] -- Configured cppcheck exclude dirs and/or files: 
+[1.945s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.945s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.946s] -- Added test 'lint_cmake' to check CMake code style
+[1.947s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.950s] -- Added test 'uncrustify' to check C / C++ code style
+[1.950s] -- Configured uncrustify additional arguments: 
+[1.953s] -- Added test 'xmllint' to check XML markup files
+[1.956s] -- Configuring done (1.8s)
+[1.978s] -- Generating done (0.0s)
+[1.984s] -- Build files have been written to: /home/zxq/ros_lesson/build/controller
+[2.066s] [ 50%] Built target turtle_client
+[2.068s] [100%] Built target turtle_srv
+[2.091s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[2.092s] Invoking command in '/home/zxq/ros_lesson/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller
+[2.105s] -- Install configuration: ""
+[2.107s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_srv
+[2.109s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_client
+[2.109s] -- Installing: /home/zxq/ros_lesson/install/controller/share/controller//launch
+[2.110s] -- Installing: /home/zxq/ros_lesson/install/controller/share/controller//launch/demo_launch.py
+[2.110s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[2.110s] -- Installing: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[2.110s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.sh
+[2.110s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.dsv
+[2.111s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.sh
+[2.111s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.dsv
+[2.111s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.bash
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.sh
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.zsh
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.dsv
+[2.112s] -- Installing: /home/zxq/ros_lesson/install/controller/share/controller/package.dsv
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/packages/controller
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig.cmake
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[2.112s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/package.xml
+[2.117s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller

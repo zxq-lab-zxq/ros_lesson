@@ -1,0 +1,27 @@
+[0.015s] Invoking command in '/home/zxq/ros_lesson/build/controller': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[0.150s] [ 50%] Built target turtle_srv
+[0.175s] [ 75%] [32mBuilding CXX object CMakeFiles/turtle_client.dir/src/client.cpp.o[0m
+[9.624s] [100%] [32m[1mLinking CXX executable turtle_client[0m
+[9.936s] [100%] Built target turtle_client
+[9.963s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[9.963s] Invoking command in '/home/zxq/ros_lesson/build/controller': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller
+[9.984s] -- Install configuration: ""
+[9.985s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_srv
+[9.990s] -- Installing: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_client
+[9.990s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/install/controller/lib/controller/turtle_client" to ""
+[9.990s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.sh
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.dsv
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.sh
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.dsv
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.bash
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.sh
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.zsh
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.dsv
+[9.991s] -- Installing: /home/zxq/ros_lesson/install/controller/share/controller/package.dsv
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/packages/controller
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig.cmake
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[9.991s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/package.xml
+[9.995s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': AMENT_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zxq/ros_lesson/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller

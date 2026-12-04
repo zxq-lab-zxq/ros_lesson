@@ -1,0 +1,44 @@
+[0.035s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[0.133s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.719s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.851s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.886s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.950s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.016s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.304s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.312s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.560s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.829s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.914s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[2.033s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.186s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.186s] -- Configured cppcheck include dirs: 
+[2.187s] -- Configured cppcheck exclude dirs and/or files: 
+[2.189s] -- Added test 'lint_cmake' to check CMake code style
+[2.190s] -- Added test 'uncrustify' to check C / C++ code style
+[2.190s] -- Configured uncrustify additional arguments: 
+[2.190s] -- Added test 'xmllint' to check XML markup files
+[2.192s] -- Configuring done (2.1s)
+[2.218s] -- Generating done (0.0s)
+[2.234s] -- Build files have been written to: /home/zxq/ros_lesson/build/class3_1
+[2.330s] [100%] Built target turtle_gotoxy
+[2.363s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[2.393s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1
+[2.406s] -- Install configuration: ""
+[2.409s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy
+[2.409s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/package_run_dependencies/class3_1
+[2.410s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/parent_prefix_path/class3_1
+[2.410s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.sh
+[2.410s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.dsv
+[2.410s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.sh
+[2.410s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.dsv
+[2.411s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.bash
+[2.411s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.sh
+[2.411s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.zsh
+[2.412s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.dsv
+[2.412s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.dsv
+[2.412s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/packages/class3_1
+[2.412s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config.cmake
+[2.412s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config-version.cmake
+[2.412s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.xml
+[2.415s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1

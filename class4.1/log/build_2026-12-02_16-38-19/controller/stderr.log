@@ -1,0 +1,16 @@
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:153:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kacos[m[K’ in namespace ‘[01m[Krclcpp[m[K’ does not name a type
+  153 |     rclcpp::[01;31m[Kacos[m[K::OnSetParametersCallbackHandle::SharedPtr param_callback_handle_;
+      |             [01;31m[K^~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:[m[K In constructor ‘[01m[KTurtleGoToNode::[01;32m[KTurtleGoToNode[m[K(const std::string&)[m[K’:
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:96:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_callback_handle_[m[K’ was not declared in this scope
+   96 |         [01;31m[Kparam_callback_handle_[m[K = this->add_on_set_parameters_callback(
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:97:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_callback[m[K’ is not a member of ‘[01m[KTurtleGoToNode[m[K’
+   97 |             std::bind(&TurtleGoToNode::[01;31m[Kparam_callback[m[K, this, std::placeholders::_1));
+      |                                        [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/zxq/ros_lesson/class4.1/src/controller/src/server.cpp:100:9:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+  100 |         [01;31m[K{[m[K
+      |         [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/turtle_srv.dir/build.make:76: CMakeFiles/turtle_srv.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_srv.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

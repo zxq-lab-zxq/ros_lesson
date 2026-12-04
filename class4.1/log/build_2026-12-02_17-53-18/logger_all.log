@@ -1,0 +1,238 @@
+[0.088s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.088s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7dab84ea8290>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7dab84e87ec0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7dab84e87ec0>>, mixin_verb=('build',))
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.155s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.155s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/zxq/ros_lesson/class4.1'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chapt4_interfaces' with type 'ros.ament_cmake' and name 'chapt4_interfaces'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/controller) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/controller' with type 'ros.ament_cmake' and name 'controller'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.242s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/zxq/ros_lesson/class4.1/install
+[0.242s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/zxq/ros_lesson/install
+[0.243s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/zxq/ros_lesson/class3.1/install
+[0.246s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.312s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'chapt4_interfaces' is in: /home/zxq/ros_lesson/class4.1/install/chapt4_interfaces, /home/zxq/ros_lesson/install/chapt4_interfaces
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding chapt4_interfaces
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.313s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.314s] DEBUG:colcon.colcon_core.verb:Building package 'chapt4_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class4.1/src/chapt4_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.315s] DEBUG:colcon.colcon_core.verb:Building package 'controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class4.1/build/controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class4.1/install/controller', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class4.1/src/controller', 'symlink_install': False, 'test_result_base': None}
+[0.315s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.317s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.317s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class4.1/src/chapt4_interfaces' with build type 'ament_cmake'
+[0.317s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class4.1/src/chapt4_interfaces'
+[0.319s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.320s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.320s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.349s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2
+[15.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces -- -j2 -l2
+[15.989s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces
+[16.180s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[16.183s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces' for CMake module files
+[16.183s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces' for CMake config files
+[16.184s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[16.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[16.185s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[16.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class4.1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/chapt4_interfaces
+[16.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[16.187s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib'
+[16.188s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[16.188s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[16.189s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[16.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[16.190s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/bin'
+[16.190s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[16.190s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages'
+[16.190s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'pythonpath')
+[16.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.ps1'
+[16.192s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.dsv'
+[16.193s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.sh'
+[16.195s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/bin'
+[16.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[16.196s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[16.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[16.198s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[16.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[16.201s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[16.202s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[16.202s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces' for CMake module files
+[16.203s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces' for CMake config files
+[16.203s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[16.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[16.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[16.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[16.206s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib'
+[16.206s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[16.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[16.207s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[16.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[16.208s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/bin'
+[16.208s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[16.209s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/lib/python3.12/site-packages'
+[16.209s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'pythonpath')
+[16.209s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.ps1'
+[16.210s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.dsv'
+[16.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/hook/pythonpath.sh'
+[16.211s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/bin'
+[16.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[16.213s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[16.214s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[16.215s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[16.215s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[16.216s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[16.217s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class4.1/src/controller' with build type 'ament_cmake'
+[16.217s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class4.1/src/controller'
+[16.217s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.217s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[34.794s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class4.1/build/controller -- -j2 -l2
+[34.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class4.1/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/controller
+[34.838s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[34.839s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller' for CMake module files
+[34.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class4.1/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/class4.1/install/chapt4_interfaces:/home/zxq/ros_lesson/class4.1/install/controller:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/class3_1:/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/class3.1/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class4.1/build/controller
+[34.840s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller' for CMake config files
+[34.841s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'cmake_prefix_path')
+[34.841s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.ps1'
+[34.843s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.dsv'
+[34.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.sh'
+[34.849s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib'
+[34.849s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/bin'
+[34.849s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib/pkgconfig/controller.pc'
+[34.850s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib/python3.12/site-packages'
+[34.852s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/bin'
+[34.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.ps1'
+[34.854s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.dsv'
+[34.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.sh'
+[34.856s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.bash'
+[34.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.zsh'
+[34.858s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class4.1/install/controller/share/colcon-core/packages/controller)
+[34.859s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[34.859s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller' for CMake module files
+[34.860s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller' for CMake config files
+[34.860s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'cmake_prefix_path')
+[34.860s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.ps1'
+[34.861s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.dsv'
+[34.862s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/hook/cmake_prefix_path.sh'
+[34.863s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib'
+[34.863s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/bin'
+[34.863s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib/pkgconfig/controller.pc'
+[34.863s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/lib/python3.12/site-packages'
+[34.863s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class4.1/install/controller/bin'
+[34.864s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.ps1'
+[34.866s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.dsv'
+[34.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.sh'
+[34.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.bash'
+[34.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class4.1/install/controller/share/controller/package.zsh'
+[34.870s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class4.1/install/controller/share/colcon-core/packages/controller)
+[34.872s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[34.872s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[34.873s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[34.873s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[34.873s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[34.873s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class4.1/install/local_setup.ps1'
+[34.875s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zxq/ros_lesson/class4.1/install/_local_setup_util_ps1.py'
+[34.879s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class4.1/install/setup.ps1'
+[34.881s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class4.1/install/local_setup.sh'
+[34.887s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zxq/ros_lesson/class4.1/install/_local_setup_util_sh.py'
+[34.893s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class4.1/install/setup.sh'
+[34.897s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class4.1/install/local_setup.bash'
+[34.899s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class4.1/install/setup.bash'
+[34.902s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class4.1/install/local_setup.zsh'
+[34.905s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class4.1/install/setup.zsh'
