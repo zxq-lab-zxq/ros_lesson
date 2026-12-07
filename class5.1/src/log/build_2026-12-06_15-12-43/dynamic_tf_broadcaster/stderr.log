@@ -1,0 +1,7 @@
+[01m[K/home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster/src/dynamic_tf_broadcaster.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kturtlesim: No such file or directory
+    5 | #include [01;31m[K"turtlesim"[m[K
+      |          [01;31m[K^~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/dynamic_tf_broadcaster.dir/build.make:76: CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dynamic_tf_broadcaster.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

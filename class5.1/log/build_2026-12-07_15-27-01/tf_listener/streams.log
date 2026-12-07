@@ -1,0 +1,68 @@
+[0.062s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_listener': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_listener -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/tf_listener
+[0.603s] -- The C compiler identification is GNU 13.3.0
+[1.308s] -- The CXX compiler identification is GNU 13.3.0
+[1.492s] -- Detecting C compiler ABI info
+[2.547s] -- Detecting C compiler ABI info - done
+[2.620s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.624s] -- Detecting C compile features
+[2.626s] -- Detecting C compile features - done
+[2.722s] -- Detecting CXX compiler ABI info
+[3.575s] -- Detecting CXX compiler ABI info - done
+[3.652s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.659s] -- Detecting CXX compile features
+[3.663s] -- Detecting CXX compile features - done
+[3.713s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.774s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.795s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[6.216s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[6.328s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[6.465s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.691s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.613s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[7.654s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[8.620s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[8.852s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[9.120s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.798s] -- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)
+[10.252s] -- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[11.535s] -- Found tf2_geometry_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[11.657s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[11.676s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.683s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[11.733s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[12.720s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.720s] -- Configured cppcheck include dirs: 
+[12.726s] -- Configured cppcheck exclude dirs and/or files: 
+[12.726s] -- Added test 'lint_cmake' to check CMake code style
+[12.741s] -- Added test 'uncrustify' to check C / C++ code style
+[12.742s] -- Configured uncrustify additional arguments: 
+[12.742s] -- Added test 'xmllint' to check XML markup files
+[12.752s] -- Configuring done (12.6s)
+[12.837s] -- Generating done (0.0s)
+[12.863s] -- Build files have been written to: /home/zxq/ros_lesson/class5.1/build/tf_listener
+[12.941s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_listener' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_listener -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/tf_listener
+[12.943s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_listener': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/tf_listener -- -j2 -l2
+[13.497s] [ 50%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[84.860s] [100%] [32m[1mLinking CXX executable tf_listener[0m
+[87.417s] [100%] Built target tf_listener
+[87.472s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_listener' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/tf_listener -- -j2 -l2
+[87.481s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_listener': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/tf_listener
+[87.548s] -- Install configuration: ""
+[87.552s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/lib/tf_listener/tf_listener
+[87.567s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/install/tf_listener/lib/tf_listener/tf_listener" to ""
+[87.568s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/ament_index/resource_index/package_run_dependencies/tf_listener
+[87.569s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/ament_index/resource_index/parent_prefix_path/tf_listener
+[87.574s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/environment/ament_prefix_path.sh
+[87.574s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/environment/ament_prefix_path.dsv
+[87.576s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/environment/path.sh
+[87.578s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/environment/path.dsv
+[87.579s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/local_setup.bash
+[87.580s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/local_setup.sh
+[87.581s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/local_setup.zsh
+[87.587s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/local_setup.dsv
+[87.588s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/package.dsv
+[87.589s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/ament_index/resource_index/packages/tf_listener
+[87.590s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/cmake/tf_listenerConfig.cmake
+[87.596s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/cmake/tf_listenerConfig-version.cmake
+[87.597s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_listener/share/tf_listener/package.xml
+[87.606s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_listener' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/tf_listener

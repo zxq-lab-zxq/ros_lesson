@@ -1,0 +1,69 @@
+[0.109s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster
+[1.418s] -- The C compiler identification is GNU 13.3.0
+[2.515s] -- The CXX compiler identification is GNU 13.3.0
+[2.947s] -- Detecting C compiler ABI info
+[4.549s] -- Detecting C compiler ABI info - done
+[4.670s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.672s] -- Detecting C compile features
+[4.682s] -- Detecting C compile features - done
+[4.866s] -- Detecting CXX compiler ABI info
+[6.065s] -- Detecting CXX compiler ABI info - done
+[6.192s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.196s] -- Detecting CXX compile features
+[6.205s] -- Detecting CXX compile features - done
+[6.247s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[7.871s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[9.226s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[9.635s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[9.777s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[9.904s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.067s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.952s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[10.972s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[12.001s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[12.247s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[12.503s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[13.545s] -- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)
+[13.954s] -- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[15.404s] -- Found tf2_geometry_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[15.511s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[15.521s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[15.522s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[15.551s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[15.841s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[16.510s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[16.514s] -- Configured cppcheck include dirs: 
+[16.514s] -- Configured cppcheck exclude dirs and/or files: 
+[16.523s] -- Added test 'lint_cmake' to check CMake code style
+[16.528s] -- Added test 'uncrustify' to check C / C++ code style
+[16.531s] -- Configured uncrustify additional arguments: 
+[16.534s] -- Added test 'xmllint' to check XML markup files
+[16.547s] -- Configuring done (16.3s)
+[16.689s] -- Generating done (0.1s)
+[16.735s] -- Build files have been written to: /home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster
+[16.829s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster
+[16.831s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster -- -j2 -l2
+[17.191s] [ 50%] [32mBuilding CXX object CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.o[0m
+[88.873s] [100%] [32m[1mLinking CXX executable dynamic_tf_broadcaster[0m
+[92.465s] [100%] Built target dynamic_tf_broadcaster
+[92.578s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster -- -j2 -l2
+[92.584s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster
+[92.673s] -- Install configuration: ""
+[92.678s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster
+[92.728s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster" to ""
+[92.730s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/ament_index/resource_index/package_run_dependencies/dynamic_tf_broadcaster
+[92.741s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/ament_index/resource_index/parent_prefix_path/dynamic_tf_broadcaster
+[92.748s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.sh
+[92.748s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.dsv
+[92.758s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.sh
+[92.758s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.dsv
+[92.762s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.bash
+[92.776s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.sh
+[92.777s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.zsh
+[92.785s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.dsv
+[92.789s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.dsv
+[92.794s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/ament_index/resource_index/packages/dynamic_tf_broadcaster
+[92.795s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig.cmake
+[92.810s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig-version.cmake
+[92.810s] -- Installing: /home/zxq/ros_lesson/class5.1/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.xml
+[92.828s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/dynamic_tf_broadcaster

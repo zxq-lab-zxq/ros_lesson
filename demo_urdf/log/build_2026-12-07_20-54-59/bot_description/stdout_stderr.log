@@ -1,0 +1,78 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (4.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/zxq/ros_lesson/demo_urdf/build/bot_description
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/launch
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/launch/display_robot.launch
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/setup.zsh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/_local_setup_util_ps1.py
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/_local_setup_util_sh.py
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/setup.bash
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/setup.sh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/local_setup.sh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/.colcon_install_layout
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/local_setup.bash
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/local_setup.ps1
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/COLCON_IGNORE
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/setup.ps1
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/install/local_setup.zsh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/first_robot_urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/first_robot.urdf
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/latest_build
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/latest
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45/logger_all.log
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45/events.log
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/log/COLCON_IGNORE
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/first_robot.pdf
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/build
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/build/.built_by
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/build/COLCON_IGNORE
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/urdf/first_robot.gv
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/config
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/config/rviz_demo.rviz
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/bot.urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/sensor
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/sensor/laser.urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/sensor/camera.urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/sensor/imu.urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/bot/base.urdf.xacro
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/ament_index/resource_index/package_run_dependencies/bot_description
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/ament_index/resource_index/parent_prefix_path/bot_description
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/environment/ament_prefix_path.sh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/environment/ament_prefix_path.dsv
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/environment/path.sh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/environment/path.dsv
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/local_setup.bash
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/local_setup.sh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/local_setup.zsh
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/package.dsv
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/ament_index/resource_index/packages/bot_description
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/cmake/bot_descriptionConfig.cmake
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/cmake/bot_descriptionConfig-version.cmake
+-- Installing: /home/zxq/ros_lesson/demo_urdf/install/bot_description/share/bot_description/package.xml

@@ -1,0 +1,22 @@
+[0.056s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[1.353s] [100%] Built target turtle_gotoxy
+[1.599s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/class3_1 -- -j2 -l2
+[1.608s] Invoking command in '/home/zxq/ros_lesson/build/class3_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1
+[1.672s] -- Install configuration: ""
+[1.695s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/lib/class3_1/turtle_gotoxy
+[1.699s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/package_run_dependencies/class3_1
+[1.705s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/parent_prefix_path/class3_1
+[1.714s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.sh
+[1.715s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/ament_prefix_path.dsv
+[1.719s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.sh
+[1.722s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/environment/path.dsv
+[1.722s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.bash
+[1.723s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.sh
+[1.730s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.zsh
+[1.734s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/local_setup.dsv
+[1.741s] -- Installing: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.dsv
+[1.744s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/ament_index/resource_index/packages/class3_1
+[1.745s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config.cmake
+[1.745s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/cmake/class3_1Config-version.cmake
+[1.745s] -- Up-to-date: /home/zxq/ros_lesson/install/class3_1/share/class3_1/package.xml
+[1.757s] Invoked command in '/home/zxq/ros_lesson/build/class3_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/class3_1

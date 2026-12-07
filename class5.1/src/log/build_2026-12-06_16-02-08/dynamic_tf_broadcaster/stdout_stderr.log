@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.o[0m
+[100%] [32m[1mLinking CXX executable dynamic_tf_broadcaster[0m
+[100%] Built target dynamic_tf_broadcaster
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster" to ""
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/package_run_dependencies/dynamic_tf_broadcaster
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/parent_prefix_path/dynamic_tf_broadcaster
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.sh
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.dsv
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.sh
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.dsv
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.bash
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.sh
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.zsh
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.dsv
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/packages/dynamic_tf_broadcaster
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig.cmake
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig-version.cmake
+-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.xml

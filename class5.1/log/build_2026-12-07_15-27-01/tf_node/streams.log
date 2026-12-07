@@ -1,0 +1,69 @@
+[0.133s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_node -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/tf_node
+[0.612s] -- The C compiler identification is GNU 13.3.0
+[1.234s] -- The CXX compiler identification is GNU 13.3.0
+[1.442s] -- Detecting C compiler ABI info
+[2.469s] -- Detecting C compiler ABI info - done
+[2.542s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.549s] -- Detecting C compile features
+[2.549s] -- Detecting C compile features - done
+[2.646s] -- Detecting CXX compiler ABI info
+[3.632s] -- Detecting CXX compiler ABI info - done
+[3.704s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.711s] -- Detecting CXX compile features
+[3.712s] -- Detecting CXX compile features - done
+[3.737s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.873s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.837s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[6.216s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[6.366s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[6.571s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.732s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.464s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[7.482s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[8.229s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[8.416s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[8.631s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.387s] -- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)
+[9.640s] -- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[10.931s] -- Found tf2_geometry_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[11.056s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[11.068s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.071s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[11.104s] -- Found turtlesim: 1.8.4 (/opt/ros/jazzy/share/turtlesim/cmake)
+[11.401s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[11.956s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.961s] -- Configured cppcheck include dirs: 
+[11.961s] -- Configured cppcheck exclude dirs and/or files: 
+[11.964s] -- Added test 'lint_cmake' to check CMake code style
+[11.974s] -- Added test 'uncrustify' to check C / C++ code style
+[11.975s] -- Configured uncrustify additional arguments: 
+[11.977s] -- Added test 'xmllint' to check XML markup files
+[11.985s] -- Configuring done (11.7s)
+[12.143s] -- Generating done (0.1s)
+[12.211s] -- Build files have been written to: /home/zxq/ros_lesson/class5.1/build/tf_node
+[12.347s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_node -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/install/tf_node
+[12.369s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/tf_node -- -j2 -l2
+[13.026s] [ 50%] [32mBuilding CXX object CMakeFiles/tf_node.dir/src/tf_node.cpp.o[0m
+[83.317s] [100%] [32m[1mLinking CXX executable tf_node[0m
+[85.415s] [100%] Built target tf_node
+[85.470s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/build/tf_node -- -j2 -l2
+[85.476s] Invoking command in '/home/zxq/ros_lesson/class5.1/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/tf_node
+[85.519s] -- Install configuration: ""
+[85.520s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/lib/tf_node/tf_node
+[85.552s] -- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/install/tf_node/lib/tf_node/tf_node" to ""
+[85.552s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/package_run_dependencies/tf_node
+[85.558s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/parent_prefix_path/tf_node
+[85.558s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/ament_prefix_path.sh
+[85.560s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/ament_prefix_path.dsv
+[85.560s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/path.sh
+[85.561s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/path.dsv
+[85.561s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.bash
+[85.561s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.sh
+[85.563s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.zsh
+[85.563s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.dsv
+[85.564s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/package.dsv
+[85.564s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/packages/tf_node
+[85.564s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/cmake/tf_nodeConfig.cmake
+[85.564s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/cmake/tf_nodeConfig-version.cmake
+[85.565s] -- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/package.xml
+[85.567s] Invoked command in '/home/zxq/ros_lesson/class5.1/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/build/tf_node

@@ -1,0 +1,230 @@
+[0.000000] (-) TimerEvent: {}
+[0.001657] (dynamic_tf_broadcaster) JobQueued: {'identifier': 'dynamic_tf_broadcaster', 'dependencies': OrderedDict()}
+[0.001733] (static_tf_broadcaster) JobQueued: {'identifier': 'static_tf_broadcaster', 'dependencies': OrderedDict()}
+[0.001763] (dynamic_tf_broadcaster) JobStarted: {'identifier': 'dynamic_tf_broadcaster'}
+[0.024709] (static_tf_broadcaster) JobStarted: {'identifier': 'static_tf_broadcaster'}
+[0.039157] (dynamic_tf_broadcaster) JobProgress: {'identifier': 'dynamic_tf_broadcaster', 'progress': 'cmake'}
+[0.041242] (dynamic_tf_broadcaster) JobProgress: {'identifier': 'dynamic_tf_broadcaster', 'progress': 'build'}
+[0.042003] (dynamic_tf_broadcaster) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', '--', '-j2', '-l2'], 'cwd': '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 60424 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'OLDPWD': '/home/zxq/ros_lesson/class5.1', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-baad3acf-2e62-4113-9f7a-6faf802f5754.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 60424 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.058729] (static_tf_broadcaster) JobProgress: {'identifier': 'static_tf_broadcaster', 'progress': 'cmake'}
+[0.061490] (static_tf_broadcaster) JobProgress: {'identifier': 'static_tf_broadcaster', 'progress': 'build'}
+[0.062259] (static_tf_broadcaster) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', '--', '-j2', '-l2'], 'cwd': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 60424 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'OLDPWD': '/home/zxq/ros_lesson/class5.1', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-baad3acf-2e62-4113-9f7a-6faf802f5754.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 60424 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099524] (-) TimerEvent: {}
+[0.201979] (-) TimerEvent: {}
+[0.303611] (-) TimerEvent: {}
+[0.308774] (dynamic_tf_broadcaster) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/dynamic_tf_broadcaster.dir/src/dynamic_tf_broadcaster.cpp.o\x1b[0m\n'}
+[0.343634] (static_tf_broadcaster) StdoutLine: {'line': b'[100%] Built target static_tf_broadcaster\n'}
+[0.367946] (static_tf_broadcaster) CommandEnded: {'returncode': 0}
+[0.369594] (static_tf_broadcaster) JobProgress: {'identifier': 'static_tf_broadcaster', 'progress': 'install'}
+[0.386369] (static_tf_broadcaster) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster'], 'cwd': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 60424 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'OLDPWD': '/home/zxq/ros_lesson/class5.1', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-baad3acf-2e62-4113-9f7a-6faf802f5754.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 60424 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.401893] (static_tf_broadcaster) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.402679] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib/static_tf_broadcaster/static_tf_broadcaster\n'}
+[0.403334] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/ament_index/resource_index/package_run_dependencies/static_tf_broadcaster\n'}
+[0.403681] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/ament_index/resource_index/parent_prefix_path/static_tf_broadcaster\n'}
+[0.403791] (-) TimerEvent: {}
+[0.404131] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/environment/ament_prefix_path.sh\n'}
+[0.404447] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/environment/ament_prefix_path.dsv\n'}
+[0.405455] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/environment/path.sh\n'}
+[0.406401] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/environment/path.dsv\n'}
+[0.406558] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/local_setup.bash\n'}
+[0.406642] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/local_setup.sh\n'}
+[0.407443] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/local_setup.zsh\n'}
+[0.408186] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/local_setup.dsv\n'}
+[0.408412] (static_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.dsv\n'}
+[0.408506] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/ament_index/resource_index/packages/static_tf_broadcaster\n'}
+[0.409429] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/cmake/static_tf_broadcasterConfig.cmake\n'}
+[0.409582] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/cmake/static_tf_broadcasterConfig-version.cmake\n'}
+[0.409678] (static_tf_broadcaster) StdoutLine: {'line': b'-- Up-to-date: /home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.xml\n'}
+[0.412370] (static_tf_broadcaster) CommandEnded: {'returncode': 0}
+[0.504068] (-) TimerEvent: {}
+[0.507740] (static_tf_broadcaster) JobEnded: {'identifier': 'static_tf_broadcaster', 'rc': 0}
+[0.604134] (-) TimerEvent: {}
+[0.705141] (-) TimerEvent: {}
+[0.806749] (-) TimerEvent: {}
+[0.908781] (-) TimerEvent: {}
+[1.009086] (-) TimerEvent: {}
+[1.110655] (-) TimerEvent: {}
+[1.210958] (-) TimerEvent: {}
+[1.311379] (-) TimerEvent: {}
+[1.411796] (-) TimerEvent: {}
+[1.515854] (-) TimerEvent: {}
+[1.616393] (-) TimerEvent: {}
+[1.721627] (-) TimerEvent: {}
+[1.821954] (-) TimerEvent: {}
+[1.922845] (-) TimerEvent: {}
+[2.024286] (-) TimerEvent: {}
+[2.125750] (-) TimerEvent: {}
+[2.226097] (-) TimerEvent: {}
+[2.329324] (-) TimerEvent: {}
+[2.429631] (-) TimerEvent: {}
+[2.530322] (-) TimerEvent: {}
+[2.631638] (-) TimerEvent: {}
+[2.731953] (-) TimerEvent: {}
+[2.832300] (-) TimerEvent: {}
+[2.932635] (-) TimerEvent: {}
+[3.033641] (-) TimerEvent: {}
+[3.135137] (-) TimerEvent: {}
+[3.237690] (-) TimerEvent: {}
+[3.338051] (-) TimerEvent: {}
+[3.438374] (-) TimerEvent: {}
+[3.538770] (-) TimerEvent: {}
+[3.643278] (-) TimerEvent: {}
+[3.743611] (-) TimerEvent: {}
+[3.843939] (-) TimerEvent: {}
+[3.944240] (-) TimerEvent: {}
+[4.044567] (-) TimerEvent: {}
+[4.144914] (-) TimerEvent: {}
+[4.245247] (-) TimerEvent: {}
+[4.351839] (-) TimerEvent: {}
+[4.463770] (-) TimerEvent: {}
+[4.564649] (-) TimerEvent: {}
+[4.677496] (-) TimerEvent: {}
+[4.786024] (-) TimerEvent: {}
+[4.886642] (-) TimerEvent: {}
+[4.987722] (-) TimerEvent: {}
+[5.088644] (-) TimerEvent: {}
+[5.189040] (-) TimerEvent: {}
+[5.290350] (-) TimerEvent: {}
+[5.390827] (-) TimerEvent: {}
+[5.492140] (-) TimerEvent: {}
+[5.595661] (-) TimerEvent: {}
+[5.695978] (-) TimerEvent: {}
+[5.796386] (-) TimerEvent: {}
+[5.896749] (-) TimerEvent: {}
+[5.997722] (-) TimerEvent: {}
+[6.098899] (-) TimerEvent: {}
+[6.199801] (-) TimerEvent: {}
+[6.300344] (-) TimerEvent: {}
+[6.401159] (-) TimerEvent: {}
+[6.502643] (-) TimerEvent: {}
+[6.613037] (-) TimerEvent: {}
+[6.713795] (-) TimerEvent: {}
+[6.814420] (-) TimerEvent: {}
+[6.918645] (-) TimerEvent: {}
+[7.020852] (-) TimerEvent: {}
+[7.124751] (-) TimerEvent: {}
+[7.225198] (-) TimerEvent: {}
+[7.326220] (-) TimerEvent: {}
+[7.427595] (-) TimerEvent: {}
+[7.528174] (-) TimerEvent: {}
+[7.632805] (-) TimerEvent: {}
+[7.733271] (-) TimerEvent: {}
+[7.834634] (-) TimerEvent: {}
+[7.936872] (-) TimerEvent: {}
+[8.037222] (-) TimerEvent: {}
+[8.139135] (-) TimerEvent: {}
+[8.239940] (-) TimerEvent: {}
+[8.340940] (-) TimerEvent: {}
+[8.442421] (-) TimerEvent: {}
+[8.547813] (-) TimerEvent: {}
+[8.648423] (-) TimerEvent: {}
+[8.748948] (-) TimerEvent: {}
+[8.849575] (-) TimerEvent: {}
+[8.950219] (-) TimerEvent: {}
+[9.051976] (-) TimerEvent: {}
+[9.152465] (-) TimerEvent: {}
+[9.254894] (-) TimerEvent: {}
+[9.356747] (-) TimerEvent: {}
+[9.457312] (-) TimerEvent: {}
+[9.558249] (-) TimerEvent: {}
+[9.661652] (-) TimerEvent: {}
+[9.763789] (-) TimerEvent: {}
+[9.864865] (-) TimerEvent: {}
+[9.967173] (-) TimerEvent: {}
+[10.067610] (-) TimerEvent: {}
+[10.169079] (-) TimerEvent: {}
+[10.269409] (-) TimerEvent: {}
+[10.370787] (-) TimerEvent: {}
+[10.471770] (-) TimerEvent: {}
+[10.574507] (-) TimerEvent: {}
+[10.675101] (-) TimerEvent: {}
+[10.779738] (-) TimerEvent: {}
+[10.896173] (-) TimerEvent: {}
+[11.004122] (-) TimerEvent: {}
+[11.104651] (-) TimerEvent: {}
+[11.205554] (-) TimerEvent: {}
+[11.315541] (-) TimerEvent: {}
+[11.416889] (-) TimerEvent: {}
+[11.518809] (-) TimerEvent: {}
+[11.620583] (-) TimerEvent: {}
+[11.721277] (-) TimerEvent: {}
+[11.825886] (-) TimerEvent: {}
+[11.926954] (-) TimerEvent: {}
+[12.028269] (-) TimerEvent: {}
+[12.129362] (-) TimerEvent: {}
+[12.230662] (-) TimerEvent: {}
+[12.331822] (-) TimerEvent: {}
+[12.433622] (-) TimerEvent: {}
+[12.534216] (-) TimerEvent: {}
+[12.636703] (-) TimerEvent: {}
+[12.738289] (-) TimerEvent: {}
+[12.840080] (-) TimerEvent: {}
+[12.940843] (-) TimerEvent: {}
+[13.041410] (-) TimerEvent: {}
+[13.142734] (-) TimerEvent: {}
+[13.243517] (-) TimerEvent: {}
+[13.345022] (-) TimerEvent: {}
+[13.445723] (-) TimerEvent: {}
+[13.546220] (-) TimerEvent: {}
+[13.647033] (-) TimerEvent: {}
+[13.748466] (-) TimerEvent: {}
+[13.850977] (-) TimerEvent: {}
+[13.951945] (-) TimerEvent: {}
+[14.053932] (-) TimerEvent: {}
+[14.155353] (-) TimerEvent: {}
+[14.257746] (-) TimerEvent: {}
+[14.358107] (-) TimerEvent: {}
+[14.458921] (-) TimerEvent: {}
+[14.560431] (-) TimerEvent: {}
+[14.662067] (-) TimerEvent: {}
+[14.763687] (-) TimerEvent: {}
+[14.865321] (-) TimerEvent: {}
+[14.965904] (-) TimerEvent: {}
+[15.068051] (-) TimerEvent: {}
+[15.170477] (-) TimerEvent: {}
+[15.272178] (-) TimerEvent: {}
+[15.373285] (-) TimerEvent: {}
+[15.474596] (-) TimerEvent: {}
+[15.577345] (-) TimerEvent: {}
+[15.677738] (-) TimerEvent: {}
+[15.778280] (-) TimerEvent: {}
+[15.878948] (-) TimerEvent: {}
+[15.980856] (-) TimerEvent: {}
+[16.082245] (-) TimerEvent: {}
+[16.183262] (-) TimerEvent: {}
+[16.285009] (-) TimerEvent: {}
+[16.385330] (-) TimerEvent: {}
+[16.424465] (dynamic_tf_broadcaster) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable dynamic_tf_broadcaster\x1b[0m\n'}
+[16.485469] (-) TimerEvent: {}
+[16.585738] (-) TimerEvent: {}
+[16.686025] (-) TimerEvent: {}
+[16.788394] (-) TimerEvent: {}
+[16.888756] (-) TimerEvent: {}
+[16.989764] (-) TimerEvent: {}
+[17.090757] (-) TimerEvent: {}
+[17.135274] (dynamic_tf_broadcaster) StdoutLine: {'line': b'[100%] Built target dynamic_tf_broadcaster\n'}
+[17.154962] (dynamic_tf_broadcaster) CommandEnded: {'returncode': 0}
+[17.162806] (dynamic_tf_broadcaster) JobProgress: {'identifier': 'dynamic_tf_broadcaster', 'progress': 'install'}
+[17.163112] (dynamic_tf_broadcaster) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster'], 'cwd': '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'zxq', 'SSH_CLIENT': '192.168.64.1 60424 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/helpers/browser.sh', 'HOME': '/home/zxq', 'OLDPWD': '/home/zxq/ros_lesson/class5.1', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-baad3acf-2e62-4113-9f7a-6faf802f5754.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'zxq', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zxq/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/zxq/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b2ff685cdf.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': 'cf0d4e6831834946eaa16aa2a8d869d1', 'SSH_CONNECTION': '192.168.64.1 60424 192.168.64.137 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[17.179224] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.179739] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster\n'}
+[17.185046] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/dynamic_tf_broadcaster/dynamic_tf_broadcaster" to ""\n'}
+[17.185277] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/package_run_dependencies/dynamic_tf_broadcaster\n'}
+[17.186874] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/parent_prefix_path/dynamic_tf_broadcaster\n'}
+[17.190595] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.sh\n'}
+[17.190978] (-) TimerEvent: {}
+[17.191555] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/ament_prefix_path.dsv\n'}
+[17.200997] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.sh\n'}
+[17.201421] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/environment/path.dsv\n'}
+[17.201916] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.bash\n'}
+[17.202687] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.sh\n'}
+[17.203248] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.zsh\n'}
+[17.206661] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/local_setup.dsv\n'}
+[17.206840] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.dsv\n'}
+[17.207306] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/ament_index/resource_index/packages/dynamic_tf_broadcaster\n'}
+[17.207870] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig.cmake\n'}
+[17.210454] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/cmake/dynamic_tf_broadcasterConfig-version.cmake\n'}
+[17.211192] (dynamic_tf_broadcaster) StdoutLine: {'line': b'-- Installing: /home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.xml\n'}
+[17.221423] (dynamic_tf_broadcaster) CommandEnded: {'returncode': 0}
+[17.285681] (dynamic_tf_broadcaster) JobEnded: {'identifier': 'dynamic_tf_broadcaster', 'rc': 0}
+[17.289074] (-) EventReactorShutdown: {}

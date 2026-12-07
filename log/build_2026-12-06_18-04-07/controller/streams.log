@@ -1,0 +1,26 @@
+[0.033s] Invoking command in '/home/zxq/ros_lesson/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/dynamic_tf_broadcaster:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[0.232s] [ 50%] Built target turtle_srv
+[0.246s] [100%] Built target turtle_client
+[0.273s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/dynamic_tf_broadcaster:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/build/controller -- -j2 -l2
+[0.274s] Invoking command in '/home/zxq/ros_lesson/build/controller': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/dynamic_tf_broadcaster:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller
+[0.291s] -- Install configuration: ""
+[0.291s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_srv
+[0.292s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/lib/controller/turtle_client
+[0.293s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller//launch
+[0.293s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller//launch/demo_launch.py
+[0.298s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[0.298s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[0.298s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.sh
+[0.298s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/ament_prefix_path.dsv
+[0.298s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.sh
+[0.299s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/environment/path.dsv
+[0.299s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.bash
+[0.299s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.sh
+[0.299s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.zsh
+[0.299s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/local_setup.dsv
+[0.299s] -- Installing: /home/zxq/ros_lesson/install/controller/share/controller/package.dsv
+[0.301s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/ament_index/resource_index/packages/controller
+[0.301s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig.cmake
+[0.301s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[0.301s] -- Up-to-date: /home/zxq/ros_lesson/install/controller/share/controller/package.xml
+[0.307s] Invoked command in '/home/zxq/ros_lesson/build/controller' returned '0': CMAKE_PREFIX_PATH=/home/zxq/ros_lesson/install/chapt4_interfaces:/home/zxq/ros_lesson/install/static_tf_broadcaster:/home/zxq/ros_lesson/install/server:/home/zxq/ros_lesson/install/dynamic_tf_broadcaster:/home/zxq/ros_lesson/install/controller:/home/zxq/ros_lesson/install/class3_1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/build/controller

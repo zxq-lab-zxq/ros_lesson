@@ -1,0 +1,317 @@
+[0.476s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.476s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72288329c200>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x722883277ec0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x722883277ec0>>, mixin_verb=('build',))
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.560s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/zxq/ros_lesson/class5.1/src'
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.561s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extensions ['ignore', 'ignore_ament_install']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extension 'ignore'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extension 'ignore_ament_install'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extensions ['colcon_pkg']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extension 'colcon_pkg'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extensions ['colcon_meta']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extension 'colcon_meta'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extensions ['ros']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(dynamic_tf_broadcaster) by extension 'ros'
+[0.599s] DEBUG:colcon.colcon_core.package_identification:Package 'dynamic_tf_broadcaster' with type 'ros.ament_cmake' and name 'dynamic_tf_broadcaster'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.599s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extensions ['ignore', 'ignore_ament_install']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extension 'ignore'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extension 'ignore_ament_install'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extensions ['colcon_pkg']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extension 'colcon_pkg'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extensions ['colcon_meta']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extension 'colcon_meta'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extensions ['ros']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(static_tf_broadcaster) by extension 'ros'
+[0.601s] DEBUG:colcon.colcon_core.package_identification:Package 'static_tf_broadcaster' with type 'ros.ament_cmake' and name 'static_tf_broadcaster'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extensions ['ignore', 'ignore_ament_install']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extension 'ignore'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extension 'ignore_ament_install'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extensions ['colcon_pkg']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extension 'colcon_pkg'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extensions ['colcon_meta']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extension 'colcon_meta'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extensions ['ros']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(tf_listener) by extension 'ros'
+[0.603s] DEBUG:colcon.colcon_core.package_identification:Package 'tf_listener' with type 'ros.ament_cmake' and name 'tf_listener'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extensions ['ignore', 'ignore_ament_install']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extension 'ignore_ament_install'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extensions ['colcon_pkg']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extension 'colcon_pkg'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extensions ['colcon_meta']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extension 'colcon_meta'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extensions ['ros']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(tf_node) by extension 'ros'
+[0.605s] DEBUG:colcon.colcon_core.package_identification:Package 'tf_node' with type 'ros.ament_cmake' and name 'tf_node'
+[0.605s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.605s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.605s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.635s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.635s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.640s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/jazzy
+[0.641s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.785s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_args' from command line to 'None'
+[0.785s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_target' from command line to 'None'
+[0.785s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.785s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_clean_cache' from command line to 'False'
+[0.786s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_clean_first' from command line to 'False'
+[0.786s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'cmake_force_configure' from command line to 'False'
+[0.786s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'ament_cmake_args' from command line to 'None'
+[0.786s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'catkin_cmake_args' from command line to 'None'
+[0.786s] Level 5:colcon.colcon_core.verb:set package 'dynamic_tf_broadcaster' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.786s] DEBUG:colcon.colcon_core.verb:Building package 'dynamic_tf_broadcaster' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster', 'symlink_install': False, 'test_result_base': None}
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_target' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_clean_cache' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_clean_first' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'cmake_force_configure' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'ament_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'catkin_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'static_tf_broadcaster' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.787s] DEBUG:colcon.colcon_core.verb:Building package 'static_tf_broadcaster' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster', 'symlink_install': False, 'test_result_base': None}
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_target' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_clean_cache' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_clean_first' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'cmake_force_configure' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_listener' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'tf_listener' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class5.1/src/build/tf_listener', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class5.1/src/install/tf_listener', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class5.1/src/tf_listener', 'symlink_install': False, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_target' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'tf_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'tf_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zxq/ros_lesson/class5.1/src/build/tf_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zxq/ros_lesson/class5.1/src/install/tf_node', 'merge_install': False, 'path': '/home/zxq/ros_lesson/class5.1/src/tf_node', 'symlink_install': False, 'test_result_base': None}
+[0.789s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.789s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.790s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster' with build type 'ament_cmake'
+[0.790s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class5.1/src/dynamic_tf_broadcaster'
+[0.798s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.798s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.798s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.802s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster' with build type 'ament_cmake'
+[0.803s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class5.1/src/static_tf_broadcaster'
+[0.803s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.803s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.819s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster -- -j2 -l2
+[0.846s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster -- -j2 -l2
+[1.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster -- -j2 -l2
+[1.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster
+[1.366s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster -- -j2 -l2
+[1.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster
+[1.394s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamic_tf_broadcaster)
+[1.400s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/dynamic_tf_broadcaster
+[1.419s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster' for CMake module files
+[1.420s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster' for CMake config files
+[1.420s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamic_tf_broadcaster', 'cmake_prefix_path')
+[1.421s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.ps1'
+[1.424s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.dsv'
+[1.425s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.sh'
+[1.426s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib'
+[1.426s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/bin'
+[1.427s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/pkgconfig/dynamic_tf_broadcaster.pc'
+[1.427s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/python3.12/site-packages'
+[1.428s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/bin'
+[1.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.ps1'
+[1.430s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.dsv'
+[1.431s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.sh'
+[1.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.bash'
+[1.433s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.zsh'
+[1.435s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/colcon-core/packages/dynamic_tf_broadcaster)
+[1.436s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamic_tf_broadcaster)
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster' for CMake module files
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster' for CMake config files
+[1.437s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamic_tf_broadcaster', 'cmake_prefix_path')
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.ps1'
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.dsv'
+[1.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/hook/cmake_prefix_path.sh'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib'
+[1.446s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/bin'
+[1.446s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/pkgconfig/dynamic_tf_broadcaster.pc'
+[1.446s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/lib/python3.12/site-packages'
+[1.447s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/bin'
+[1.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.ps1'
+[1.449s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.dsv'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.sh'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.bash'
+[1.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/dynamic_tf_broadcaster/package.zsh'
+[1.452s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/dynamic_tf_broadcaster/share/colcon-core/packages/dynamic_tf_broadcaster)
+[1.453s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class5.1/src/tf_listener' with build type 'ament_cmake'
+[1.454s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class5.1/src/tf_listener'
+[1.454s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.454s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.458s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(static_tf_broadcaster)
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster' for CMake module files
+[1.461s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster' for CMake config files
+[1.459s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/static_tf_broadcaster
+[1.462s] Level 1:colcon.colcon_core.shell:create_environment_hook('static_tf_broadcaster', 'cmake_prefix_path')
+[1.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.ps1'
+[1.464s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.dsv'
+[1.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.sh'
+[1.470s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib'
+[1.470s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/bin'
+[1.470s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib/pkgconfig/static_tf_broadcaster.pc'
+[1.471s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib/python3.12/site-packages'
+[1.471s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/bin'
+[1.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.ps1'
+[1.473s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.dsv'
+[1.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.sh'
+[1.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.bash'
+[1.476s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.zsh'
+[1.476s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/colcon-core/packages/static_tf_broadcaster)
+[1.479s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(static_tf_broadcaster)
+[1.479s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster' for CMake module files
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster' for CMake config files
+[1.480s] Level 1:colcon.colcon_core.shell:create_environment_hook('static_tf_broadcaster', 'cmake_prefix_path')
+[1.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.ps1'
+[1.481s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.dsv'
+[1.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/hook/cmake_prefix_path.sh'
+[1.486s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib'
+[1.486s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/bin'
+[1.486s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib/pkgconfig/static_tf_broadcaster.pc'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/lib/python3.12/site-packages'
+[1.487s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/bin'
+[1.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.ps1'
+[1.490s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.dsv'
+[1.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.sh'
+[1.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.bash'
+[1.495s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/static_tf_broadcaster/package.zsh'
+[1.498s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/static_tf_broadcaster/share/colcon-core/packages/static_tf_broadcaster)
+[1.501s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zxq/ros_lesson/class5.1/src/tf_node' with build type 'ament_cmake'
+[1.501s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zxq/ros_lesson/class5.1/src/tf_node'
+[1.501s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.503s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/tf_listener': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/tf_listener -- -j2 -l2
+[1.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_node -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/src/install/tf_node
+[5.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zxq/ros_lesson/class5.1/src/tf_node -DCMAKE_INSTALL_PREFIX=/home/zxq/ros_lesson/class5.1/src/install/tf_node
+[5.434s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/tf_node -- -j2 -l2
+[29.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/tf_listener' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/tf_listener -- -j2 -l2
+[29.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/tf_listener': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/tf_listener
+[29.919s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tf_listener)
+[29.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/tf_listener' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/tf_listener
+[29.919s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener' for CMake module files
+[29.922s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener' for CMake config files
+[29.924s] Level 1:colcon.colcon_core.shell:create_environment_hook('tf_listener', 'cmake_prefix_path')
+[29.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.ps1'
+[29.927s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.dsv'
+[29.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.sh'
+[29.933s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib'
+[29.934s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/bin'
+[29.935s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib/pkgconfig/tf_listener.pc'
+[29.940s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib/python3.12/site-packages'
+[29.940s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/bin'
+[29.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.ps1'
+[29.946s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.dsv'
+[29.950s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.sh'
+[29.953s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.bash'
+[29.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.zsh'
+[29.965s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/colcon-core/packages/tf_listener)
+[29.970s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tf_listener)
+[29.970s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener' for CMake module files
+[29.971s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener' for CMake config files
+[29.977s] Level 1:colcon.colcon_core.shell:create_environment_hook('tf_listener', 'cmake_prefix_path')
+[29.978s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.ps1'
+[29.983s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.dsv'
+[29.988s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/hook/cmake_prefix_path.sh'
+[29.995s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib'
+[29.995s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/bin'
+[29.995s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib/pkgconfig/tf_listener.pc'
+[29.995s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/lib/python3.12/site-packages'
+[29.998s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/bin'
+[29.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.ps1'
+[30.004s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.dsv'
+[30.009s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.sh'
+[30.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.bash'
+[30.019s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/tf_listener/package.zsh'
+[30.023s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/tf_listener/share/colcon-core/packages/tf_listener)
+[39.057s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/class5.1/src/build/tf_node -- -j2 -l2
+[39.058s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/tf_node
+[39.090s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tf_node)
+[39.090s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node' for CMake module files
+[39.091s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node' for CMake config files
+[39.091s] Level 1:colcon.colcon_core.shell:create_environment_hook('tf_node', 'cmake_prefix_path')
+[39.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.ps1'
+[39.092s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.dsv'
+[39.092s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.sh'
+[39.097s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zxq/ros_lesson/class5.1/src/build/tf_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/class5.1/src/build/tf_node
+[39.098s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib'
+[39.098s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/bin'
+[39.098s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib/pkgconfig/tf_node.pc'
+[39.098s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib/python3.12/site-packages'
+[39.099s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/bin'
+[39.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.ps1'
+[39.102s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.dsv'
+[39.103s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.sh'
+[39.104s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.bash'
+[39.105s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.zsh'
+[39.110s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/colcon-core/packages/tf_node)
+[39.111s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tf_node)
+[39.111s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node' for CMake module files
+[39.112s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node' for CMake config files
+[39.112s] Level 1:colcon.colcon_core.shell:create_environment_hook('tf_node', 'cmake_prefix_path')
+[39.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.ps1'
+[39.115s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.dsv'
+[39.115s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/hook/cmake_prefix_path.sh'
+[39.117s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib'
+[39.117s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/bin'
+[39.117s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib/pkgconfig/tf_node.pc'
+[39.117s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/lib/python3.12/site-packages'
+[39.117s] Level 1:colcon.colcon_core.environment:checking '/home/zxq/ros_lesson/class5.1/src/install/tf_node/bin'
+[39.118s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.ps1'
+[39.118s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.dsv'
+[39.119s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.sh'
+[39.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.bash'
+[39.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/tf_node/package.zsh'
+[39.124s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zxq/ros_lesson/class5.1/src/install/tf_node/share/colcon-core/packages/tf_node)
+[39.130s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[39.131s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[39.131s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[39.131s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[39.138s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[39.138s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class5.1/src/install/local_setup.ps1'
+[39.145s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zxq/ros_lesson/class5.1/src/install/_local_setup_util_ps1.py'
+[39.153s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class5.1/src/install/setup.ps1'
+[39.162s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class5.1/src/install/local_setup.sh'
+[39.164s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zxq/ros_lesson/class5.1/src/install/_local_setup_util_sh.py'
+[39.167s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class5.1/src/install/setup.sh'
+[39.175s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class5.1/src/install/local_setup.bash'
+[39.178s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class5.1/src/install/setup.bash'
+[39.180s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zxq/ros_lesson/class5.1/src/install/local_setup.zsh'
+[39.184s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zxq/ros_lesson/class5.1/src/install/setup.zsh'

@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/tf_node.dir/src/tf_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable tf_node[0m
+[100%] Built target tf_node
+-- Install configuration: ""
+-- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/lib/tf_node/tf_node
+-- Set non-toolchain portion of runtime path of "/home/zxq/ros_lesson/class5.1/install/tf_node/lib/tf_node/tf_node" to ""
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/package_run_dependencies/tf_node
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/parent_prefix_path/tf_node
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/ament_prefix_path.sh
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/path.sh
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/environment/path.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.bash
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.sh
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.zsh
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/local_setup.dsv
+-- Installing: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/package.dsv
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/ament_index/resource_index/packages/tf_node
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/cmake/tf_nodeConfig.cmake
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/cmake/tf_nodeConfig-version.cmake
+-- Up-to-date: /home/zxq/ros_lesson/class5.1/install/tf_node/share/tf_node/package.xml

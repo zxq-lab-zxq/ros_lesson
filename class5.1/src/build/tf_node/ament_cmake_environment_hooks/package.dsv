@@ -1,0 +1,4 @@
+source;share/tf_node/local_setup.bash
+source;share/tf_node/local_setup.dsv
+source;share/tf_node/local_setup.sh
+source;share/tf_node/local_setup.zsh
