@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro = "http://www.ros.org/wiki/xacro" name="robot">
+    <xacro:include filename="$(find bot_description)/bot/common_inertial.xacro"/>
+    <xacro:macro name="base_xacro" params="length radius">
+        <!--抬升机器人到平面-->
+        <link name="base_footprint" />
+        <joint name="base_joint" type="fixed">
+            <parent link="base_footprint"/>
+            <child link="base_link"/>
+            <origin xyz="0 0 ${length/2.0+0.032}" rpy="0 0 0"/>
+        </joint>
+
+        <!--gazebo可见，修改颜色-->
+        <gazebo reference="base_link">
+            <material>Gazebo/Black</material>
+        </gazebo>
+
+        <link name="base_link">
+            <visual>
+                <origin xyz="0 0 0" rpy="0 0 0"/>
+                <geometry>
+                    <cylinder radius="${radius}" length="${length}"/>
+                </geometry>
+                <material name="blue">
+                    <color rgba="0.1 0.1 1.0 0.5"/>
+                </material>
+            </visual>
+            <collision>
+                <origin xyz="0 0 0" rpy="0 0 0"/>
+                <geometry>
+                    <cylinder radius="${radius}" length="${length}"/>
+                </geometry>
+                <material name="white">
+                    <color rgba="1 1 1 0.5"/>
+                </material>
+            </collision>
+            <xacro:cylinder_inertial m="1.0" r="${radius}" h="${length}"/>
+        </link>
+    </xacro:macro>
+</robot>

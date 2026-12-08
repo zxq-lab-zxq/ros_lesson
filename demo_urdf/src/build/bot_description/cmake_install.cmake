@@ -47,6 +47,8 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     "/home/zxq/ros_lesson/demo_urdf/src/bot_description/launch"
     "/home/zxq/ros_lesson/demo_urdf/src/bot_description/urdf"
     "/home/zxq/ros_lesson/demo_urdf/src/bot_description/config"
+    "/home/zxq/ros_lesson/demo_urdf/src/bot_description/bot"
+    "/home/zxq/ros_lesson/demo_urdf/src/bot_description/world"
     )
 endif()
 

@@ -2,6 +2,11 @@
 <robot xmlns:xacro = "http://www.ros.org/wiki/xacro" name="">
     <xacro:include filename="$(find bot_description)/bot/common_inertial.xacro"/>
     <xacro:macro name="imu_xacro" params="xyz">
+        <!--gazebo可见，修改颜色-->
+        <gazebo reference="imu_link">
+            <material>Gazebo/Blue</material>
+        </gazebo>
+
         <link name="imu_link">
             <visual>
                 <origin xyz="0 0 0" rpy="0 0 0"/>

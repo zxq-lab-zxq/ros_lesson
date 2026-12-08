@@ -2,6 +2,19 @@
 <robot xmlns:xacro = "http://www.ros.org/wiki/xacro" name="robot">
     <xacro:include filename="$(find bot_description)/bot/common_inertial.xacro"/>
     <xacro:macro name="caster_xacro" params="caster_name xyz">
+        <!--gazebo可见，修改颜色-->
+        <gazebo reference="${caster_name}_caster_link">
+            <material>Gazebo/White</material>
+        </gazebo>
+
+        <!--gazebo可见，mu1切向摩擦系数，mu2法向摩擦系数，kp接触刚度系数，kd阻尼系数-->
+        <gazebo reference="${caster_name}_caster_link">
+            <mu1 value="2.0" />
+            <mu2 value="2.0" />
+            <kp value="1000000000.0" />
+            <kd value="1.0" />
+        </gazebo>
+
         <link name="${caster_name}_caster_link">
             <visual>
                 <origin xyz="0 0 0" rpy="0 0 0"/>

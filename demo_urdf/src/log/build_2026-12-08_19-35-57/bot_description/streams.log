@@ -1,0 +1,76 @@
+[0.038s] Invoking command in '/home/zxq/ros_lesson/demo_urdf/src/build/bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/demo_urdf/src/build/bot_description -- -j2 -l2
+[0.170s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.632s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.778s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.778s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.780s] -- Added test 'lint_cmake' to check CMake code style
+[0.782s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.790s] -- Added test 'xmllint' to check XML markup files
+[0.798s] -- Configuring done (0.7s)
+[0.815s] -- Generating done (0.0s)
+[0.820s] -- Build files have been written to: /home/zxq/ros_lesson/demo_urdf/src/build/bot_description
+[0.861s] Invoked command in '/home/zxq/ros_lesson/demo_urdf/src/build/bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zxq/ros_lesson/demo_urdf/src/build/bot_description -- -j2 -l2
+[0.876s] Invoking command in '/home/zxq/ros_lesson/demo_urdf/src/build/bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/demo_urdf/src/build/bot_description
+[0.892s] -- Install configuration: ""
+[0.893s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch
+[0.893s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/gazebo_wprld.launch.py
+[0.894s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/display_robot.launch
+[0.894s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf
+[0.894s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install
+[0.894s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/setup.zsh
+[0.899s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/_local_setup_util_ps1.py
+[0.899s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/_local_setup_util_sh.py
+[0.899s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/setup.bash
+[0.900s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/setup.sh
+[0.903s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/local_setup.sh
+[0.905s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/.colcon_install_layout
+[0.906s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/local_setup.bash
+[0.907s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/local_setup.ps1
+[0.908s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/COLCON_IGNORE
+[0.909s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/setup.ps1
+[0.911s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/local_setup.zsh
+[0.911s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/first_robot_urdf.xacro
+[0.912s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/first_robot.urdf
+[0.912s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log
+[0.912s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/latest_build
+[0.913s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/latest
+[0.914s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45
+[0.914s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45/logger_all.log
+[0.915s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/build_2026-12-07_17-57-45/events.log
+[0.915s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/log/COLCON_IGNORE
+[0.916s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/first_robot.pdf
+[0.916s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/build
+[0.916s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/build/.built_by
+[0.918s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/build/COLCON_IGNORE
+[0.918s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/first_robot.gv
+[0.918s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/config
+[0.919s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/config/rviz_demo.rviz
+[0.919s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot
+[0.919s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/bot.urdf.xacro
+[0.920s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/sensor
+[0.921s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/sensor/laser.urdf.xacro
+[0.921s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/sensor/camera.urdf.xacro
+[0.921s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/sensor/imu.urdf.xacro
+[0.921s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/base.urdf.xacro
+[0.922s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/actuator
+[0.922s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/actuator/wheel.urdf.xacro
+[0.922s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/actuator/caster.urdf.xacro
+[0.924s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/common_inertial.xacro
+[0.924s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/world
+[0.924s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/world/my_world.sdf
+[0.925s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/ament_index/resource_index/package_run_dependencies/bot_description
+[0.925s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/ament_index/resource_index/parent_prefix_path/bot_description
+[0.925s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/environment/ament_prefix_path.sh
+[0.926s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/environment/ament_prefix_path.dsv
+[0.927s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/environment/path.sh
+[0.927s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/environment/path.dsv
+[0.927s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/local_setup.bash
+[0.927s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/local_setup.sh
+[0.927s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/local_setup.zsh
+[0.928s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/local_setup.dsv
+[0.930s] -- Installing: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/package.dsv
+[0.930s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/ament_index/resource_index/packages/bot_description
+[0.930s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/cmake/bot_descriptionConfig.cmake
+[0.930s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/cmake/bot_descriptionConfig-version.cmake
+[0.930s] -- Up-to-date: /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/package.xml
+[0.932s] Invoked command in '/home/zxq/ros_lesson/demo_urdf/src/build/bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zxq/ros_lesson/demo_urdf/src/build/bot_description

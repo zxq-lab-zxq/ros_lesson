@@ -231,7 +231,9 @@
 			[
 				"launch",
 				"urdf",
-				"config"
+				"config",
+				"bot",
+				"world"
 			],
 			"type" : "directory"
 		},
