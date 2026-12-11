@@ -53,6 +53,10 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/bot_description" TYPE PROGRAM FILES "/home/zxq/ros_lesson/demo_urdf/src/bot_description/src/joint_state_relay.py")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/zxq/ros_lesson/demo_urdf/src/build/bot_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/bot_description")
 endif()
 

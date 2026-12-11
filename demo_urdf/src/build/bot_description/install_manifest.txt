@@ -1,4 +1,4 @@
-/home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/gazebo_wprld.launch.py
+/home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/gazebo_world.launch.py
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/gazebo_robot.launch.py
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/launch/display_robot.launch
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/urdf/install/setup.zsh
@@ -32,8 +32,10 @@
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/base.urdf.xacro
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/actuator/wheel.urdf.xacro
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/actuator/caster.urdf.xacro
+/home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/plugin/plugin_drive.xacro
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/bot/common_inertial.xacro
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/world/my_world.sdf
+/home/zxq/ros_lesson/demo_urdf/src/install/bot_description/lib/bot_description/joint_state_relay.py
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/ament_index/resource_index/package_run_dependencies/bot_description
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/ament_index/resource_index/parent_prefix_path/bot_description
 /home/zxq/ros_lesson/demo_urdf/src/install/bot_description/share/bot_description/environment/ament_prefix_path.sh

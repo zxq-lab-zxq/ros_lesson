@@ -15,6 +15,11 @@ install(DIRECTORY launch urdf config bot world
   DESTINATION share/${PROJECT_NAME}
 )
 
+install(PROGRAMS 
+  src/joint_state_relay.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
   # the following line skips the linter which checks for copyrights
